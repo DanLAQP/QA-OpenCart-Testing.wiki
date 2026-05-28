@@ -38,7 +38,6 @@ La selección de OpenCart como el Sistema Bajo Prueba se fundamenta bajo el cump
 
 # 3. Herramientas
 
-*(Puedes agregar aquí el listado de las herramientas que utilizarán para el testing y DevOps, por ejemplo: PHPUnit, GitHub Actions, Docker, etc.)*
 
 ---
 
