@@ -5,7 +5,7 @@
 ## 1.1. Objetivo
 Asegurar la calidad y el correcto funcionamiento a nivel de código de los componentes individuales de OpenCart. Se validará que las funciones y métodos de los módulos seleccionados retornen los valores esperados ante diferentes escenarios (datos válidos, inválidos y casos extremos).
 
-## 1.2. Alcance (Scope)
+## 1.2. Alcance
 El plan cubrirá exclusivamente la capa lógica (controladores y modelos) de los siguientes 6 módulos críticos del sistema:
 1. **Login y Registro** (Autenticación, validación de contraseñas, sesiones).
 2. **Carrito de Compras** (Cálculo de subtotales, impuestos, agregar/eliminar items).
