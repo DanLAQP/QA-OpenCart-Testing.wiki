@@ -28,7 +28,7 @@ Para garantizar la participación equitativa, cada integrante será responsable 
 | 2. Carrito de Compras | - | ⏳ Pendiente |
 | 3. Checkout / Pago | - | ⏳ Pendiente |
 | 4. Catálogo y Búsqueda | - | ⏳ Pendiente |
-| 5. Gestión de Inventario - | ⏳ Pendiente |
+| 5. Gestión de Inventario | - | ⏳ Pendiente |
 | 6. Sistema de Reseñas | - | ⏳ Pendiente |
 
 ## 1.5. Criterios de Éxito
