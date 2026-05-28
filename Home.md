@@ -24,11 +24,11 @@ Para garantizar la participación equitativa, cada integrante será responsable 
 
 | Módulo Asignado | Responsable | Estado |
 | :--- | :--- | :--- |
-| 1. Login y Registro | -  | ⏳ Pendiente |
-| 2. Carrito de Compras | - | ⏳ Pendiente |
-| 3. Checkout / Pago | - | ⏳ Pendiente |
-| 4. Catálogo y Búsqueda | - | ⏳ Pendiente |
-| 5. Gestión de Inventario | - | ⏳ Pendiente |
+| 1. Login y Registro | Mariana  | ⏳ Pendiente |
+| 2. Carrito de Compras | Alvaro | ⏳ Pendiente |
+| 3. Checkout / Pago | Garlet | ⏳ Pendiente |
+| 4. Catálogo y Búsqueda | Alexander | ⏳ Pendiente |
+| 5. Gestión de Inventario | Aguero | ⏳ Pendiente |
 | 6. Sistema de Reseñas | - | ⏳ Pendiente |
 
 ## 1.5. Criterios de Éxito
