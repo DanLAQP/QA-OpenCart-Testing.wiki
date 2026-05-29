@@ -14,9 +14,17 @@
 
 ---
 
-### GitHub Projects
+## 📋 Gestión del Proyecto
 
-![Kanban](URL_DE_IMAGEN)
+El seguimiento de las actividades se realiza mediante GitHub Projects, utilizando una metodología Kanban para organizar las tareas en las siguientes etapas:
+
+- 📌 Pendiente
+- 🚧 En Progreso
+- ✅ Completado
+
+### Enlace al Proyecto
+
+🔗 https://github.com/users/DanLAQP/projects/2
 
 ---
 
