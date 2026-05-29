@@ -1,5 +1,3 @@
-# 🧪 Casos de Prueba
-
 ## 🔐 Login y Registro
 
 ### Caso 01 — Inicio de sesión válido
