@@ -1,10 +1,10 @@
-## 🎯 Objetivo
+## Objetivo
 
 Garantizar la calidad y estabilidad de OpenCart mediante pruebas unitarias sobre módulos críticos del sistema.
 
 ---
 
-## 📦 Alcance
+## Alcance
 
 Las pruebas cubrirán modelos y controladores de los siguientes módulos:
 
@@ -17,7 +17,7 @@ Las pruebas cubrirán modelos y controladores de los siguientes módulos:
 
 ---
 
-## 🧪 Herramientas y Entorno
+## Herramientas y Entorno
 
 | Herramienta | Uso |
 |---|---|
