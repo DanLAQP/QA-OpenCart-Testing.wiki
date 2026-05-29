@@ -1,5 +1,3 @@
-# 👥 Módulos y Asignaciones
-
 Cada integrante será responsable del diseño, implementación y ejecución de pruebas unitarias.
 
 | Nº | Módulo | Responsable | Estado |
