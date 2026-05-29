@@ -1,5 +1,3 @@
-# 📋 Plan de Pruebas Unitarias
-
 ## 🎯 Objetivo
 
 Garantizar la calidad y estabilidad de OpenCart mediante pruebas unitarias sobre módulos críticos del sistema.
