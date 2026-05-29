@@ -1,4 +1,4 @@
-## ✅ Criterios de Éxito
+## 4.1 Criterios de Éxito
 
 Una prueba será considerada exitosa cuando:
 
@@ -9,7 +9,7 @@ Una prueba será considerada exitosa cuando:
 
 ---
 
-## 📈 Cobertura
+## 4.2 Cobertura
 
 | Tipo | Objetivo |
 |---|---|
@@ -20,7 +20,7 @@ Una prueba será considerada exitosa cuando:
 
 ---
 
-## 🔄 Flujo de Trabajo
+## 4.3 Flujo de Trabajo
 
 1. Crear Issue
 2. Implementar prueba
