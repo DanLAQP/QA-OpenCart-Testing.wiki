@@ -1,5 +1,3 @@
-# 📷 Evidencias y Resultados
-
 ## ✅ Resultados Esperados
 
 - Reducción de errores
