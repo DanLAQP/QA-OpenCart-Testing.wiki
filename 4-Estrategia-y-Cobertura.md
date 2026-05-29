@@ -1,5 +1,3 @@
-# 📊 Estrategia y Cobertura
-
 ## ✅ Criterios de Éxito
 
 Una prueba será considerada exitosa cuando:
