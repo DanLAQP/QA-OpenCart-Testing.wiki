@@ -1,1 +1,19 @@
-Welcome to the QA-OpenCart-Testing wiki!
+# 🛒 OpenCart QA Project
+
+![Logo](https://www.opencart.com/application/view/image/icon/opencart-logo.png)
+
+Bienvenido al proyecto de pruebas unitarias de OpenCart.
+
+## 📚 Documentación
+
+- [1. Plan de Pruebas](./1-Plan-de-Pruebas)
+- [2. Módulos y Asignaciones](./2-Modulos-y-Asignaciones)
+- [3. Casos de Prueba](./3-Casos-de-Prueba)
+- [4. Estrategia y Cobertura](./4-Estrategia-y-Cobertura)
+- [5. Evidencias y Resultados](./5-Evidencias-y-Resultados)
+
+---
+
+## 🎯 Objetivo General
+
+Implementar pruebas unitarias sobre módulos críticos de OpenCart utilizando PHPUnit y GitHub Projects para garantizar la calidad y estabilidad del sistema.
