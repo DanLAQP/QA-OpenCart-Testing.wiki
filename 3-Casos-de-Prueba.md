@@ -70,7 +70,7 @@ Evalúa el comportamiento del sistema en los límites mínimos y máximos permit
 
 ---
 
-## 🛒 Módulo: Carrito de Compras
+## Módulo: Carrito de Compras
 
 ### Caso 05 — Agregar Producto Disponible
 
@@ -124,7 +124,7 @@ Evalúa el comportamiento del sistema en los límites mínimos y máximos permit
 
 ---
 
-## 💳 Módulo: Checkout / Pago
+## Módulo: Checkout / Pago
 
 ### Caso 09 — Checkout con Datos Válidos
 
@@ -178,7 +178,7 @@ Evalúa el comportamiento del sistema en los límites mínimos y máximos permit
 
 ---
 
-## 🔎 Módulo: Catálogo y Búsqueda
+## Módulo: Catálogo y Búsqueda
 
 ### Caso 13 — Búsqueda con Producto Existente
 
@@ -232,7 +232,7 @@ Evalúa el comportamiento del sistema en los límites mínimos y máximos permit
 
 ---
 
-## 📦 Módulo: Gestión de Inventario
+## Módulo: Gestión de Inventario
 
 ### Caso 17 — Descontar Stock con Compra Válida
 
@@ -286,7 +286,7 @@ Evalúa el comportamiento del sistema en los límites mínimos y máximos permit
 
 ---
 
-## ⭐ Módulo: Sistema de Reseñas
+## Módulo: Sistema de Reseñas
 
 ### Caso 21 — Reseña Válida
 
@@ -340,7 +340,7 @@ Evalúa el comportamiento del sistema en los límites mínimos y máximos permit
 
 ---
 
-## 📊 Resumen de Cobertura
+## Resumen de Cobertura
 
 | Nº | Módulo | Responsable | Partición de Equivalencia | AVL | Estado |
 |---|---|---|---|---|---|
