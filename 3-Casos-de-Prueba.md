@@ -1,10 +1,10 @@
-## Objetivo
+## 3.1 Objetivo
 
 Definir los casos de prueba unitarios para los módulos críticos de OpenCart utilizando **Partición de Equivalencia** y **Análisis de Valores Límite (AVL)**.
 
 ---
 
-## Técnicas Utilizadas
+## 3.2 Técnicas Utilizadas
 
 ### Partición de Equivalencia
 
@@ -15,8 +15,8 @@ Divide los datos de entrada en clases válidas e inválidas.
 Evalúa el comportamiento del sistema en los límites mínimos y máximos permitidos.
 
 ---
-
-## 🔐 Módulo: Login y Registro
+## 3.3 Modulos
+## Módulo: Login y Registro
 
 ### Caso 01 — Inicio de Sesión Válido
 
