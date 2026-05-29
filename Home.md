@@ -4,7 +4,7 @@
 
 Bienvenido al proyecto de pruebas unitarias de OpenCart.
 
-## 📚 Documentación
+## Documentación
 
 - [1. Plan de Pruebas](./1-Plan-de-Pruebas)
 - [2. Módulos y Asignaciones](./2-Modulos-y-Asignaciones)
@@ -14,6 +14,6 @@ Bienvenido al proyecto de pruebas unitarias de OpenCart.
 
 ---
 
-## 🎯 Objetivo General
+## Objetivo General
 
 Implementar pruebas unitarias sobre módulos críticos de OpenCart utilizando PHPUnit y GitHub Projects para garantizar la calidad y estabilidad del sistema.
