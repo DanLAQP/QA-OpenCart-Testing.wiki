@@ -3,7 +3,7 @@
 <details open>
   <summary><strong><a href="Pruebas-Unitarias">Pruebas Unitarias</a></strong></summary>
 
-  * [Plan de Pruebas Unitarias](1-Plan-de-Pruebas-Unitarias#1-Plan-de-Pruebas-Unitarias)
+  * [Plan de Pruebas Unitarias](Plan-de-Pruebas-Unitarias#1-Plan-de-Pruebas-Unitarias)
   * [Diseño de Casos de Prueba](Pruebas-Unitarias#2-diseño-de-casos-de-prueba)
   * [Informe de Resultados](Pruebas-Unitarias#3-informe-de-resultados)
 </details>
@@ -11,7 +11,7 @@
 <details open>
   <summary><strong><a href="Pruebas-de-Integracion">Pruebas de Integración</a></strong></summary>
 
-  * [Plan de Pruebas de Integración](1-Plan-de-Pruebas-de-Integración#1-plan-de-pruebas-de-integración)
+  * [Plan de Pruebas de Integración](Plan-de-Pruebas-de-Integración#1-plan-de-pruebas-de-integración)
   * [Diseño de Casos de Prueba](Pruebas-de-Integracion#2-diseño-de-casos-de-prueba)
   * [Informe de Resultados](Pruebas-de-Integracion#3-informe-de-resultados)
 </details>
