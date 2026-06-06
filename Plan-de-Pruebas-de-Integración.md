@@ -95,7 +95,7 @@ Los principales entregables de prueba son:
 Se consideran finalizadas las pruebas cuando se ejecutan el 100% de los casos de prueba definidos para los requisitos de prioridad alta el Test Lead ha aprobado el informe final de pruebas.
 
 ### 5.4. Requisitos del Entorno
-* **Framework:** PHPUnit con extensión para Bases de Datos (`DbUnit` o aserciones de BD).
+* **Framework:** PHPUnit con extensión para Bases de Datos (DbUnit o aserciones de BD).
 * **Infraestructura:** Repositorio en GitHub y GitHub Actions para integración continua.
 * **Base de datos:** Instancia de MySQL de prueba, aislada de la producción.
 
