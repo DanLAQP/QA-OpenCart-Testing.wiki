@@ -7,9 +7,9 @@
 ---
 
 > **Navegación Rápida:**
-> * [1. Plan de Pruebas de Integración](#1-plan-de-pruebas-de-integración)
-> * [2. Diseño de Casos de Prueba](#2-diseño-de-casos-de-prueba)
-> * [3. Informe de Resultados](#3-informe-de-resultados)
+> - [1. Plan de Pruebas de Integración](./1-Plan-de-Pruebas de Integración)
+> * [2. Diseño de Casos de Prueba](./2-diseño-de-casos-de-prueba)
+> * [3. Informe de Resultados](./3-informe-de-resultados)
 
 ---
 
