@@ -3,7 +3,7 @@
 <details open>
   <summary><strong><a href="Pruebas-Unitarias">Pruebas Unitarias</a></strong></summary>
 
-  * [Plan de Pruebas Unitarias](Pruebas-Unitarias#1-plan-de-pruebas-unitarias)
+  * [Plan de Pruebas Unitarias](Pruebas-Unitarias#1-Plan-de-Pruebas-Unitarias)
   * [Diseño de Casos de Prueba](Pruebas-Unitarias#2-diseño-de-casos-de-prueba)
   * [Informe de Resultados](Pruebas-Unitarias#3-informe-de-resultados)
 </details>
