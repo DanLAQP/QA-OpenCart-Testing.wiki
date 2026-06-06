@@ -104,7 +104,7 @@ Se deben realizar pruebas de confirmación (re-testing) para validar que los def
 
 ---
 
-## 6. Personal (Roles y Responsabilidades)
+## 6. Personal (Roles y Responsabilidades) ´Borrador aun no esta definido´
 
 Para asegurar un proceso bien organizado, se utiliza una matriz RACI para indicar quién es Responsable (R), Aprobador (A), Consultado (C) e Informado (I).
 
