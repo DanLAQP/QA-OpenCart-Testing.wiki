@@ -11,6 +11,7 @@ Bienvenido al proyecto de pruebas unitarias de OpenCart.
 - [3. Casos de Prueba](./3-Casos-de-Prueba)
 - [4. Estrategia y Cobertura](./4-Estrategia-y-Cobertura)
 - [5. Evidencias y Resultados](./5-Evidencias-y-Resultados)
+- [Pruebas de Integración](./Pruebas-de-Integración)
 
 ---
 
