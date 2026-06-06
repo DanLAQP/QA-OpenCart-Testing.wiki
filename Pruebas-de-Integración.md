@@ -1,8 +1,8 @@
 # Pruebas de Integración (QA OpenCart)
 
-**Sistema Bajo Prueba (SUT):** OpenCart v.3.x / 4.x
-**Nivel de Prueba:** Pruebas de Integración (Integration Testing)
-**Fecha:** Junio 2026
+**Sistema Bajo Prueba (SUT):** OpenCart v.3.x / 4.x <br>
+**Nivel de Prueba:** Pruebas de Integración (Integration Testing) <br>
+**Fecha:** Junio 2026 <br>
 
 ---
 
