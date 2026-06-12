@@ -253,4 +253,40 @@
 <img width="375" height="93" alt="image" src="https://github.com/user-attachments/assets/b94fa48b-0965-4880-8f06-47dd64bfa44d" />
 <img width="272" height="31" alt="image" src="https://github.com/user-attachments/assets/de8e0500-8750-4e1e-8a16-7f9f9edb8117" />
 
+---
+
+#### 📊 Detalle de Ejecución: Caso 17 (Ventana de Bloqueo Expirada)
+| ID | Descripción | Tipo | Estado | Defectos |
+| :--- | :--- | :--- | :--- | :--- |
+| **CP-L-017** | Bloqueo no aplica si los intentos son de más de 1 hora | Automatizado | **Exitoso** | No se encontraron defectos |
+
+| Resultado esperado | Resultado obtenido |
+| :--- | :--- |
+| El sistema NO aplica bloqueo, strtotime('-1 hour') > strtotime(date_modified). | El cálculo de tiempo desestimó los fallos al datar de hace 61 minutos. |
+
+**Evidencia de Pruebas:**
+
+<img width="346" height="292" alt="image" src="https://github.com/user-attachments/assets/035b58e4-8c4f-493f-983a-b1c5826922b8" />
+<img width="636" height="69" alt="image" src="https://github.com/user-attachments/assets/4ba77ffe-c5b9-4b50-b302-b69e0f06cb33" />
+
+
+---
+
+#### 📊 Detalle de Ejecución: Caso 18 (Ventana de Bloqueo Crítica)
+| ID | Descripción | Tipo | Estado | Defectos |
+| :--- | :--- | :--- | :--- | :--- |
+| **CP-L-018** | Bloqueo aplica con intentos exactamente en el límite de 1 hora | Automatizado | **Exitoso** | No se encontraron defectos |
+
+| Resultado esperado | Resultado obtenido |
+| :--- | :--- |
+| El sistema aplica bloqueo, el intento está dentro de la ventana de 1 hora. | El sistema arrojó la alerta de restricción al evaluar que restaban segundos para el cumplimiento de la hora. |
+
+**Evidencia de Pruebas:**
+
+<img width="475" height="34" alt="image" src="https://github.com/user-attachments/assets/e2a843b4-be91-4e28-8bdb-08e77867304f" />
+<img width="222" height="51" alt="image" src="https://github.com/user-attachments/assets/3678b932-9a80-48c2-817c-76e03ea51f20" />
+<img width="621" height="95" alt="image" src="https://github.com/user-attachments/assets/7eb22313-37dc-44aa-a061-99c841875590" />
+
+
+
 
