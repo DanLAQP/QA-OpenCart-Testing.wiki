@@ -78,3 +78,20 @@
 <img width="440" height="340" alt="image" src="https://github.com/user-attachments/assets/785e5f96-3e75-4cc0-a773-35d0658fb2b7" />
 <img width="556" height="99" alt="image" src="https://github.com/user-attachments/assets/e54b580a-c88f-47d0-b4a1-0a51b05ebf72" />
 
+---
+
+#### 📊 Detalle de Ejecución: Caso 6 (Contraseña Vacía)
+| ID | Descripción | Tipo | Estado | Defectos |
+| :--- | :--- | :--- | :--- | :--- |
+| **CP-L-006** | Login con contraseña vacía | Manual | **Exitoso** | No se encontraron defectos |
+
+| Resultado esperado | Resultado obtenido |
+| :--- | :--- |
+| El sistema rechaza el intento y muestra mensaje de error de campo requerido. | Intento denegado por validaciones del lado del servidor antes de procesar datos. |
+
+**Evidencia de Pruebas:**
+
+<img width="446" height="344" alt="image" src="https://github.com/user-attachments/assets/26d8b6b9-61df-4cc7-a7c8-0366de9eb3f2" />
+<img width="559" height="70" alt="image" src="https://github.com/user-attachments/assets/d90b0971-45c9-4a38-8d57-ca6b5a474442" />
+
+
