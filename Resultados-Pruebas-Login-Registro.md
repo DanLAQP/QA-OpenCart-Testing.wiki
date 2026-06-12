@@ -188,3 +188,21 @@
 <img width="231" height="64" alt="image" src="https://github.com/user-attachments/assets/b9ba1216-9445-4f3f-a710-1a21fbacd82b" />
 <img width="244" height="366" alt="image" src="https://github.com/user-attachments/assets/541b4a50-88cc-4a54-b666-0baabdcfd6b4" />
 <img width="242" height="376" alt="image" src="https://github.com/user-attachments/assets/a1264d70-881d-458d-9229-f8afb1011ab6" />
+
+---
+
+#### 📊 Detalle de Ejecución: Caso 13 (Registro de Intento Fallido)
+| ID | Descripción | Tipo | Estado | Defectos |
+| :--- | :--- | :--- | :--- | :--- |
+| **CP-L-013** | Registrar intento fallido con email+IP | Automatizado | **Exitoso** | No se encontraron defectos |
+
+| Resultado esperado | Resultado obtenido |
+| :--- | :--- |
+| Se inserta o actualiza registro en customer_login con email, IP y total incrementado. | Modificación exitosa en base de datos registrando las credenciales erróneas e IP de origen. |
+
+**Evidencia de Pruebas:**
+
+<img width="242" height="368" alt="image" src="https://github.com/user-attachments/assets/4ac95075-ec1c-40ed-9acf-833a18092dc1" />
+<img width="387" height="96" alt="image" src="https://github.com/user-attachments/assets/6b97b3ee-d0f3-4239-aefc-540e2ead8c0f" />
+<img width="561" height="48" alt="image" src="https://github.com/user-attachments/assets/64253a47-6ce2-4680-8ba1-2e8d8b47e028" />
+
