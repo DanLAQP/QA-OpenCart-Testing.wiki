@@ -112,7 +112,6 @@ Para asegurar un proceso bien organizado, se utiliza una matriz RACI para indica
 
 | Rol y Asignación | Definición del Plan | Diseño de Casos | Creación Entorno (BD) | Ejecución de Pruebas |
 | :--- | :--- | :--- | :--- | :--- |
-| **Instructor** | I | I | I | I |
 | **Test Lead** (Mariana) | A | A | I | A |
 | **Test Architect** (Daniel) | C | C | R | I |
 | **Test Design** (Alexander) | R | R | C | I |
