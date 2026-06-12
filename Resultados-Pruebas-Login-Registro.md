@@ -354,6 +354,20 @@
 <img width="222" height="352" alt="image" src="https://github.com/user-attachments/assets/9991f857-a26e-493c-b321-5b6fb85d676c" />
 <img width="831" height="142" alt="image" src="https://github.com/user-attachments/assets/83b9c4d3-8222-4056-810f-431e907309a2" />
 
+---
+
+#### 📊 Detalle de Ejecución: Caso 23 (Creación de Estructura de Sesión)
+| ID | Descripción | Tipo | Estado | Defectos |
+| :--- | :--- | :--- | :--- | :--- |
+| **CP-L-023** | Creación de sesión tras login exitoso | Automatizado | **Exitoso** | No se encontraron defectos |
+
+| Resultado esperado | Resultado obtenido |
+| :--- | :--- |
+| Session data contiene customer_id, customer_group_id, firstname, lastname, email, telephone, custom_field. | El array súper-global se estructuró con todos los parámetros informativos requeridos. |
+
+**Evidencia de Pruebas:**
+
+<img width="472" height="486" alt="image" src="https://github.com/user-attachments/assets/0d1bc8b3-8589-487d-a6dc-e00b8b278ddd" />
 
 
 
