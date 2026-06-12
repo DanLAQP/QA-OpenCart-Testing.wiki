@@ -1,6 +1,6 @@
 # Documento de Plan de Pruebas: Integración
 
-**Sistema Bajo Prueba (SUT):** OpenCart v.3.x / 4.x <br>
+**Sistema Bajo Prueba (SUT):** OpenCart 4.x <br>
 **Nivel de Prueba:** Pruebas de Integración (Integration Testing) <br>
 **Fecha:** Junio 2026 <br>
 
