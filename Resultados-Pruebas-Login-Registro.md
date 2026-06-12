@@ -206,3 +206,16 @@
 <img width="387" height="96" alt="image" src="https://github.com/user-attachments/assets/6b97b3ee-d0f3-4239-aefc-540e2ead8c0f" />
 <img width="561" height="48" alt="image" src="https://github.com/user-attachments/assets/64253a47-6ce2-4680-8ba1-2e8d8b47e028" />
 
+---
+
+#### 📊 Detalle de Ejecución: Caso 14 (Intentos desde Múltiples IP)
+| ID | Descripción | Tipo | Estado | Defectos |
+| :--- | :--- | :--- | :--- | :--- |
+| **CP-L-014** | Intentos desde diferente IP se registran separados | Automatizado | **Exitoso** | No se encontraron defectos |
+
+| Resultado esperado | Resultado obtenido |
+| :--- | :--- |
+| Se crea registro separado en customer_login para la nueva IP. | La clave primaria compuesta (Email + IP) dividió adecuadamente las métricas de fallos. |
+
+**Evidencia de Pruebas:**
+<img width="604" height="89" alt="image" src="https://github.com/user-attachments/assets/b541cc41-34b7-4cb9-b4be-c1769e27a5ed" />
