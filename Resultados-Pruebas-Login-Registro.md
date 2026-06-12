@@ -287,6 +287,43 @@
 <img width="222" height="51" alt="image" src="https://github.com/user-attachments/assets/3678b932-9a80-48c2-817c-76e03ea51f20" />
 <img width="621" height="95" alt="image" src="https://github.com/user-attachments/assets/7eb22313-37dc-44aa-a061-99c841875590" />
 
+---
+
+#### 📊 Detalle de Ejecución: Caso 19 (Cuenta No Aprobada)
+| ID | Descripción | Tipo | Estado | Defectos |
+| :--- | :--- | :--- | :--- | :--- |
+| **CP-L-019** | Login rechazado por cuenta no aprobada | Manual | **Exitoso** | No se encontraron defectos |
+
+| Resultado esperado | Resultado obtenido |
+| :--- | :--- |
+| Se muestra mensaje error_approved antes de verificar la contraseña. | La verificación del flag `status=false` abortó el login previo a validar strings de password. |
+
+**Evidencia de Pruebas:**
+
+<img width="1001" height="54" alt="image" src="https://github.com/user-attachments/assets/bf65e119-b858-4e52-a072-1965b03572a1" />
+<img width="1051" height="57" alt="image" src="https://github.com/user-attachments/assets/4d39e03f-a2ab-4114-9ed3-1eb92581c77e" />
+<img width="558" height="232" alt="image" src="https://github.com/user-attachments/assets/808279bb-e9c9-4ffb-b1a7-b1ec455d3642" />
+
+
+
+---
+
+#### 📊 Detalle de Ejecución: Caso 22 (Limpieza de Contador)
+| ID | Descripción | Tipo | Estado | Defectos |
+| :--- | :--- | :--- | :--- | :--- |
+| **CP-L-022** | Login exitoso elimina intentos previos | Automatizado | **Exitoso** | No se encontraron defectos |
+
+| Resultado esperado | Resultado obtenido |
+| :--- | :--- |
+| deleteLoginAttempts() elimina todos los registros del email en customer_login. | La base de datos purgó por completo los registros históricos vinculados al correo tras el login exitoso. |
+
+**Evidencia de Pruebas:**
+
+<img width="532" height="26" alt="image" src="https://github.com/user-attachments/assets/af0ba6ad-98a8-47d9-b6fd-f4b4fc3dcf66" />
+<img width="222" height="352" alt="image" src="https://github.com/user-attachments/assets/9991f857-a26e-493c-b321-5b6fb85d676c" />
+<img width="831" height="142" alt="image" src="https://github.com/user-attachments/assets/83b9c4d3-8222-4056-810f-431e907309a2" />
+
+
 
 
 
