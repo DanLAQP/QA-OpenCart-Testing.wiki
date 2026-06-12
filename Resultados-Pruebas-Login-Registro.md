@@ -140,3 +140,20 @@
 **Evidencia de Pruebas:**
 
 <img width="441" height="33" alt="image" src="https://github.com/user-attachments/assets/9393ddcd-358b-4112-abf0-e46042490eba" />
+
+---
+
+#### 📊 Detalle de Ejecución: Caso 10 (Longitud Token CSRF)
+| ID | Descripción | Tipo | Estado | Defectos |
+| :--- | :--- | :--- | :--- | :--- |
+| **CP-L-010** | Verificar longitud exacta del login_token | Automatizado | **Exitoso** | No se encontraron defectos |
+
+| Resultado esperado | Resultado obtenido |
+| :--- | :--- |
+| El token tiene exactamente 26 caracteres hexadecimales [0-9a-f]. | Validación algorítmica comprueba la longitud exacta y el set de caracteres hexadecimales. |
+
+**Evidencia de Pruebas:**
+
+<img width="182" height="18" alt="image" src="https://github.com/user-attachments/assets/a161be4e-6fb8-460b-a8ba-faf9f00931b2" />
+
+
