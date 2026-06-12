@@ -110,4 +110,19 @@
 <img width="445" height="344" alt="image" src="https://github.com/user-attachments/assets/502700e2-f225-40ac-aec2-6ee20ae70790" />
 <img width="567" height="79" alt="image" src="https://github.com/user-attachments/assets/8a3f532e-a0eb-4fdb-bd3d-369ea948c2ac" />
 
+---
+
+#### 📊 Detalle de Ejecución: Caso 8 (Ambos Campos Vacíos)
+| ID | Descripción | Tipo | Estado | Defectos |
+| :--- | :--- | :--- | :--- | :--- |
+| **CP-L-008** | Login con ambos campos vacíos | Manual | **Exitoso** | No se encontraron defectos |
+
+| Resultado esperado | Resultado obtenido |
+| :--- | :--- |
+| El sistema rechaza el intento y muestra mensajes de error en ambos campos. | Ambos inputs dispararon simultáneamente sus respectivas advertencias de restricción. |
+
+**Evidencia de Pruebas:**
+
+<img width="432" height="336" alt="image" src="https://github.com/user-attachments/assets/cf095809-b2a9-4abc-b2c7-3b46a6f7b674" />
+<img width="556" height="73" alt="image" src="https://github.com/user-attachments/assets/271e67fe-6e3f-47a8-a0fc-a8f1925afdb1" />
 
