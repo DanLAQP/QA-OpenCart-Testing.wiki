@@ -94,4 +94,20 @@
 <img width="446" height="344" alt="image" src="https://github.com/user-attachments/assets/26d8b6b9-61df-4cc7-a7c8-0366de9eb3f2" />
 <img width="559" height="70" alt="image" src="https://github.com/user-attachments/assets/d90b0971-45c9-4a38-8d57-ca6b5a474442" />
 
+---
+
+#### 📊 Detalle de Ejecución: Caso 7 (Email Vacío)
+| ID | Descripción | Tipo | Estado | Defectos |
+| :--- | :--- | :--- | :--- | :--- |
+| **CP-L-007** | Login con email vacío | Manual | **Exitoso** | No se encontraron defectos |
+
+| Resultado esperado | Resultado obtenido |
+| :--- | :--- |
+| El sistema rechaza el intento y muestra mensaje de error de campo requerido. | El sistema gatilló la advertencia de requerimiento sobre el input de correo electrónico. |
+
+**Evidencia de Pruebas:**
+
+<img width="445" height="344" alt="image" src="https://github.com/user-attachments/assets/502700e2-f225-40ac-aec2-6ee20ae70790" />
+<img width="567" height="79" alt="image" src="https://github.com/user-attachments/assets/8a3f532e-a0eb-4fdb-bd3d-369ea948c2ac" />
+
 
