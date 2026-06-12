@@ -62,3 +62,19 @@
 <img width="429" height="337" alt="image" src="https://github.com/user-attachments/assets/fb73da9a-988a-4b1b-b83f-5b0d91e162f9" />
 <img width="583" height="129" alt="image" src="https://github.com/user-attachments/assets/84459ecc-45fe-41a3-aa9e-363703941147" />
 
+---
+
+#### 📊 Detalle de Ejecución: Caso 5 (Email No Registrado)
+| ID | Descripción | Tipo | Estado | Defectos |
+| :--- | :--- | :--- | :--- | :--- |
+| **CP-L-005** | Login con email no registrado | Manual | **Exitoso** | No se encontraron defectos |
+
+| Resultado esperado | Resultado obtenido |
+| :--- | :--- |
+| Se muestra mensaje error_login, se registra intento fallido. | El sistema arrojó la alerta esperada de forma correcta y guardó la traza en BD. |
+
+**Evidencia de Pruebas:**
+
+<img width="440" height="340" alt="image" src="https://github.com/user-attachments/assets/785e5f96-3e75-4cc0-a773-35d0658fb2b7" />
+<img width="556" height="99" alt="image" src="https://github.com/user-attachments/assets/e54b580a-c88f-47d0-b4a1-0a51b05ebf72" />
+
