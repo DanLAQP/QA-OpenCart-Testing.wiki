@@ -579,3 +579,1065 @@
 
 <img width="1442" height="668" alt="image" src="https://github.com/user-attachments/assets/71200265-402a-40a5-a150-2adbcfa35008" />
 
+
+---
+
+### 📝 COMPONENTE 2: FORMULARIO DE REGISTRO 
+
+#### 📊 Detalle de Ejecución: Caso 37 (Visualizar Registro)
+| ID | Descripción | Tipo | Estado | Defectos |
+| :--- | :--- | :--- | :--- | :--- |
+| **CP-R-001** | Formulario visible para usuario no autenticado | Manual | **Exitoso** | No se encontraron defectos |
+
+| Resultado esperado | Resultado obtenido |
+| :--- | :--- |
+| Se muestra el formulario con campos First Name, Last Name, E-Mail, Password, Newsletter y Privacy Policy. | El sistema renderizó la vista de registro limpia con la totalidad de inputs solicitados. |
+
+**Evidencia de Pruebas:**
+
+---
+
+#### 📊 Detalle de Ejecución: Caso 38 (Registro con Sesión Activa)
+| ID | Descripción | Tipo | Estado | Defectos |
+| :--- | :--- | :--- | :--- | :--- |
+| **CP-R-002** | Cliente autenticado es redirigido desde registro | Manual | **Exitoso** | No se encontraron defectos |
+
+| Resultado esperado | Resultado obtenido |
+| :--- | :--- |
+| Sistema redirige a account/account sin mostrar el formulario. | Interceptor de rutas detectó sesión activa y aplicó re-enrutamiento al panel privado de manera inmediata. |
+
+**Evidencia de Pruebas:**
+
+---
+
+#### 📊 Detalle de Ejecución: Caso 39 (Token CSRF Registro)
+| ID | Descripción | Tipo | Estado | Defectos |
+| :--- | :--- | :--- | :--- | :--- |
+| **CP-R-003** | register_token generado al cargar formulario | Automatizado | **Exitoso** | No se encontraron defectos |
+
+| Resultado esperado | Resultado obtenido |
+| :--- | :--- |
+| Se genera register_token de exactamente 26 caracteres en sesión. | Cadena única inyectada exitosamente en el contexto de carga del formulario de registro. |
+
+**Evidencia de Pruebas:**
+
+---
+
+#### 📊 Detalle de Ejecución: Caso 40 (Registro sin Token)
+| ID | Descripción | Tipo | Estado | Defectos |
+| :--- | :--- | :--- | :--- | :--- |
+| **CP-R-004** | Registro sin register_token es rechazado | Automatizado | **Exitoso** | No se encontraron defectos |
+
+| Resultado esperado | Resultado obtenido |
+| :--- | :--- |
+| Sistema redirige a account/register sin procesar los datos. | Envío crudo vía POST interceptado y descartado por fallas en la validación de seguridad contra CSRF. |
+
+**Evidencia de Pruebas:**
+
+---
+
+#### 📊 Detalle de Ejecución: Caso 41 (Token Registro Incorrecto)
+| ID | Descripción | Tipo | Estado | Defectos |
+| :--- | :--- | :--- | :--- | :--- |
+| **CP-R-005** | Registro con register_token incorrecto rechazado | Automatizado | **Exitoso** | No se encontraron defectos |
+
+| Resultado esperado | Resultado obtenido |
+| :--- | :--- |
+| Sistema redirige a account/register sin crear la cuenta. | El sistema arrojó la alerta esperada de forma correcta al validar que los valores diferían. |
+
+**Evidencia de Pruebas:**
+
+---
+
+#### 📊 Detalle de Ejecución: Caso 42 (First Name: Mínimo Exacto)
+| ID | Descripción | Tipo | Estado | Defectos |
+| :--- | :--- | :--- | :--- | :--- |
+| **CP-R-006** | Nombre de exactamente 1 carácter (límite mínimo) | Manual | **Exitoso** | No se encontraron defectos |
+
+| Resultado esperado | Resultado obtenido |
+| :--- | :--- |
+| oc_validate_length() retorna true, campo válido. | Validación de longitud aceptó el ingreso minimalista por encajar en el límite inferior. |
+
+**Evidencia de Pruebas:**
+
+---
+
+#### 📊 Detalle de Ejecución: Caso 43 (First Name: Vacío)
+| ID | Descripción | Tipo | Estado | Defectos |
+| :--- | :--- | :--- | :--- | :--- |
+| **CP-R-007** | Nombre vacío (por debajo del mínimo) | Manual | **Exitoso** | No se encontraron defectos |
+
+| Resultado esperado | Resultado obtenido |
+| :--- | :--- |
+| Error en campo firstname, registro rechazado. | El sistema arrojó la alerta esperada de forma correcta indicando longitud insuficiente. |
+
+**Evidencia de Pruebas:**
+
+---
+
+#### 📊 Detalle de Ejecución: Caso 44 (First Name: Máximo Exacto)
+| ID | Descripción | Tipo | Estado | Defectos |
+| :--- | :--- | :--- | :--- | :--- |
+| **CP-R-008** | Nombre de 32 caracteres (límite máximo) | Manual | **Exitoso** | No se encontraron defectos |
+
+| Resultado esperado | Resultado obtenido |
+| :--- | :--- |
+| oc_validate_length() retorna true, campo válido. | Cadena larga al tope admisible fue procesada de manera correcta por los validadores del core. |
+
+**Evidencia de Pruebas:**
+
+---
+
+#### 📊 Detalle de Ejecución: Caso 45 (First Name: Desborde Máximo)
+| ID | Descripción | Tipo | Estado | Defectos |
+| :--- | :--- | :--- | :--- | :--- |
+| **CP-R-009** | Nombre de 33 caracteres (máximo+1) | Manual | **Exitoso** | No se encontraron defectos |
+
+| Resultado esperado | Resultado obtenido |
+| :--- | :--- |
+| Error en campo firstname, registro rechazado. | El sistema contuvo el desborde en base de datos deteniendo el envío por exceder el límite establecido. |
+
+**Evidencia de Pruebas:**
+
+---
+
+#### 📊 Detalle de Ejecución: Caso 46 (First Name: Flujo Estándar)
+| ID | Descripción | Tipo | Estado | Defectos |
+| :--- | :--- | :--- | :--- | :--- |
+| **CP-R-010** | Nombre dentro del rango válido | Manual | **Exitoso** | No se encontraron defectos |
+
+| Resultado esperado | Resultado obtenido |
+| :--- | :--- |
+| oc_validate_length() retorna true, campo válido. | Cadena convencional aceptada con normalidad y sin gatillar filtros reactivos. |
+
+**Evidencia de Pruebas:**
+
+---
+
+#### 📊 Detalle de Ejecución: Caso 47 (Last Name: Vacío)
+| ID | Descripción | Tipo | Estado | Defectos |
+| :--- | :--- | :--- | :--- | :--- |
+| **CP-R-011** | Apellido vacío (por debajo del mínimo) | Manual | **Exitoso** | No se encontraron defectos |
+
+| Resultado esperado | Resultado obtenido |
+| :--- | :--- |
+| Error en campo lastname, registro rechazado. | El validador detectó el string vacío e interrumpió el envío transaccional. |
+
+**Evidencia de Pruebas:**
+
+---
+
+#### 📊 Detalle de Ejecución: Caso 48 (Last Name: Mínimo Exacto)
+| ID | Descripción | Tipo | Estado | Defectos |
+| :--- | :--- | :--- | :--- | :--- |
+| **CP-R-012** | Apellido de 1 carácter (límite mínimo) | Manual | **Exitoso** | No se encontraron defectos |
+
+| Resultado esperado | Resultado obtenido |
+| :--- | :--- |
+| oc_validate_length() retorna true, campo válido. | Carácter aislado admitido y considerado un apellido válido según la lógica del core. |
+
+**Evidencia de Pruebas:**
+
+---
+
+#### 📊 Detalle de Ejecución: Caso 49 (Last Name: Máximo Exacto)
+| ID | Descripción | Tipo | Estado | Defectos |
+| :--- | :--- | :--- | :--- | :--- |
+| **CP-R-013** | Apellido de 32 caracteres (límite máximo) | Manual | **Exitoso** | No se encontraron defectos |
+
+| Resultado esperado | Resultado obtenido |
+| :--- | :--- |
+| oc_validate_length() retorna true, campo válido. | Aceptación conforme de un string de exactamente 32 unidades en el apellido. |
+
+**Evidencia de Pruebas:**
+
+---
+
+#### 📊 Detalle de Ejecución: Caso 50 (Last Name: Desborde Máximo)
+| ID | Descripción | Tipo | Estado | Defectos |
+| :--- | :--- | :--- | :--- | :--- |
+| **CP-R-014** | Apellido de 33 caracteres (máximo+1) | Manual | **Exitoso** | No se encontraron defectos |
+
+| Resultado esperado | Resultado obtenido |
+| :--- | :--- |
+| Error en campo lastname, registro rechazado. | El sistema detuvo la creación por desborde superior bloqueando la inserción insegura. |
+
+**Evidencia de Pruebas:**
+
+---
+
+#### 📊 Detalle de Ejecución: Caso 51 (Email: Sintaxis Válida)
+| ID | Descripción | Tipo | Estado | Defectos |
+| :--- | :--- | :--- | :--- | :--- |
+| **CP-R-015** | Email con formato válido | Automatizado | **Exitoso** | No se encontraron defectos |
+
+| Resultado esperado | Resultado obtenido |
+| :--- | :--- |
+| oc_validate_email() retorna true, email aceptado. | La expresión regular interna dio conformidad a la estructura del correo provisto. |
+
+**Evidencia de Pruebas:**
+
+---
+
+#### 📊 Detalle de Ejecución: Caso 52 (Email: Omisión de Arroba)
+| ID | Descripción | Tipo | Estado | Defectos |
+| :--- | :--- | :--- | :--- | :--- |
+| **CP-R-016** | Email sin arroba | Automatizado | **Exitoso** | No se encontraron defectos |
+
+| Resultado esperado | Resultado obtenido |
+| :--- | :--- |
+| oc_validate_email() retorna false, error en campo email. | El validador reconoció la anomalía estructural y bloqueó el envío de datos. |
+
+**Evidencia de Pruebas:**
+
+---
+
+#### 📊 Detalle de Ejecución: Caso 53 (Email: Omisión de Dominio)
+| ID | Descripción | Tipo | Estado | Defectos |
+| :--- | :--- | :--- | :--- | :--- |
+| **CP-R-017** | Email sin dominio | Automatizado | **Exitoso** | No se encontraron defectos |
+
+| Resultado esperado | Resultado obtenido |
+| :--- | :--- |
+| oc_validate_email() retorna false, error en campo email. | El sistema arrojó la alerta esperada de forma correcta al faltar los componentes posteriores al `@`. |
+
+**Evidencia de Pruebas:**
+
+---
+
+#### 📊 Detalle de Ejecución: Caso 54 (Email: Entrada Vacía)
+| ID | Descripción | Tipo | Estado | Defectos |
+| :--- | :--- | :--- | :--- | :--- |
+| **CP-R-018** | Email vacío | Manual | **Exitoso** | No se encontraron defectos |
+
+| Resultado esperado | Resultado obtenido |
+| :--- | :--- |
+| oc_validate_email() retorna false, error en campo email. | Solicitud cancelada inline debido a la ausencia total de datos en el campo. |
+
+**Evidencia de Pruebas:**
+
+---
+
+#### 📊 Detalle de Ejecución: Caso 55 (Email: Estructura Mínima Válida)
+| ID | Descripción | Tipo | Estado | Defectos |
+| :--- | :--- | :--- | :--- | :--- |
+| **CP-R-019** | Email mínimo válido | Automatizado | **Exitoso** | No se encontraron defectos |
+
+| Resultado esperado | Resultado obtenido |
+| :--- | :--- |
+| oc_validate_email() retorna true, email aceptado. | Correo sintéticamente corto pero correcto (`a@b.co`) procesado exitosamente por la Regex. |
+
+**Evidencia de Pruebas:**
+
+---
+
+#### 📊 Detalle de Ejecución: Caso 56 (Email Duplicado)
+| ID | Descripción | Tipo | Estado | Defectos |
+| :--- | :--- | :--- | :--- | :--- |
+| **CP-R-020** | Registro con email ya registrado | Automatizado | **Exitoso** | No se encontraron defectos |
+
+| Resultado esperado | Resultado obtenido |
+| :--- | :--- |
+| getTotalCustomersByEmail() retorna >0, se muestra error_exists, no se crea cuenta. | La base de datos impidió la duplicidad lanzando la excepción de correo ya en uso. |
+
+**Evidencia de Pruebas:**
+
+---
+
+#### 📊 Detalle de Ejecución: Caso 57 (Email Único)
+| ID | Descripción | Tipo | Estado | Defectos |
+| :--- | :--- | :--- | :--- | :--- |
+| **CP-R-021** | Registro con email único | Automatizado | **Exitoso** | No se encontraron defectos |
+
+| Resultado esperado | Resultado obtenido |
+| :--- | :--- |
+| getTotalCustomersByEmail() retorna 0, registro procede. | Confirmación de disponibilidad absoluta del identificador de correo en el sistema. |
+
+**Evidencia de Pruebas:**
+
+---
+
+#### 📊 Detalle de Ejecución: Caso 58 (Email Duplicado Case-Insensitive)
+| ID | Descripción | Tipo | Estado | Defectos |
+| :--- | :--- | :--- | :--- | :--- |
+| **CP-R-022** | Email duplicado en mayúsculas (case-insensitive) | Automatizado | **Exitoso** | No se encontraron defectos |
+
+| Resultado esperado | Resultado obtenido |
+| :--- | :--- |
+| LCASE() detecta el duplicado, muestra error_exists. | El formateo de cadenas a minúsculas en consultas de comprobación contuvo la duplicidad encubierta. |
+
+**Evidencia de Pruebas:**
+
+---
+
+#### 📊 Detalle de Ejecución: Caso 59 (Teléfono Obligatorio Vacío)
+| ID | Descripción | Tipo | Estado | Defectos |
+| :--- | :--- | :--- | :--- | :--- |
+| **CP-R-023** | Teléfono vacío con campo obligatorio | Manual | **Exitoso** | No se encontraron defectos |
+
+| Resultado esperado | Resultado obtenido |
+| :--- | :--- |
+| oc_validate_length(3,32) retorna false, error en campo telephone. | Con la regla obligatoria activa, el sistema interceptó la omisión de datos. |
+
+**Evidencia de Pruebas:**
+
+---
+
+#### 📊 Detalle de Ejecución: Caso 60 (Teléfono: Longitud Insuficiente)
+| ID | Descripción | Tipo | Estado | Defectos |
+| :--- | :--- | :--- | :--- | :--- |
+| **CP-R-024** | Teléfono de 2 caracteres (mínimo-1) | Manual | **Exitoso** | No se encontraron defectos |
+
+| Resultado esperado | Resultado obtenido |
+| :--- | :--- |
+| oc_validate_length(3,32) retorna false, error en campo telephone. | El sistema arrojó la alerta esperada de forma correcta al ingresar una cadena inferior a 3 dígitos. |
+
+**Evidencia de Pruebas:**
+
+---
+
+#### 📊 Detalle de Ejecución: Caso 61 (Teléfono: Mínimo Exacto)
+| ID | Descripción | Tipo | Estado | Defectos |
+| :--- | :--- | :--- | :--- | :--- |
+| **CP-R-025** | Teléfono de 3 caracteres (mínimo exacto) | Manual | **Exitoso** | No se encontraron defectos |
+
+| Resultado esperado | Resultado obtenido |
+| :--- | :--- |
+| oc_validate_length(3,32) retorna true, campo válido. | Validación conforme al ingresar un número telefónico de exactamente 3 caracteres. |
+
+**Evidencia de Pruebas:**
+
+---
+
+#### 📊 Detalle de Ejecución: Caso 62 (Teléfono Opcional Vacío)
+| ID | Descripción | Tipo | Estado | Defectos |
+| :--- | :--- | :--- | :--- | :--- |
+| **CP-R-026** | Teléfono vacío con campo opcional | Manual | **Exitoso** | No se encontraron defectos |
+
+| Resultado esperado | Resultado obtenido |
+| :--- | :--- |
+| No se genera error, registro puede continuar. | Al estar deshabilitada la obligatoriedad, el proceso avanzó ignorando el campo en blanco. |
+
+**Evidencia de Pruebas:**
+
+---
+
+#### 📊 Detalle de Ejecución: Caso 63 (Contraseña: Mínimo Exacto)
+| ID | Descripción | Tipo | Estado | Defectos |
+| :--- | :--- | :--- | :--- | :--- |
+| **CP-R-027** | Contraseña en el mínimo exacto | Manual | **Exitoso** | No se encontraron defectos |
+
+| Resultado esperado | Resultado obtenido |
+| :--- | :--- |
+| oc_validate_length() retorna true, contraseña válida. | Longitud de password aceptada al equiparar exactamente la variable `config_password_length`. |
+
+**Evidencia de Pruebas:**
+
+---
+
+#### 📊 Detalle de Ejecución: Caso 64 (Contraseña: Tamaño Insuficiente)
+| ID | Descripción | Tipo | Estado | Defectos |
+| :--- | :--- | :--- | :--- | :--- |
+| **CP-R-028** | Contraseña un carácter menos del mínimo | Manual | **Exitoso** | No se encontraron defectos |
+
+| Resultado esperado | Resultado obtenido |
+| :--- | :--- |
+| oc_validate_length() retorna false, error en campo password. | Sistema bloqueó la operación indicando que la contraseña ingresada es demasiado corta. |
+
+**Evidencia de Pruebas:**
+
+---
+
+#### 📊 Detalle de Ejecución: Caso 65 (Contraseña: Máximo Exacto)
+| ID | Descripción | Tipo | Estado | Defectos |
+| :--- | :--- | :--- | :--- | :--- |
+| **CP-R-029** | Contraseña de 40 caracteres (máximo exacto) | Automatizado | **Exitoso** | No se encontraron defectos |
+
+| Resultado esperado | Resultado obtenido |
+| :--- | :--- |
+| oc_validate_length() retorna true, contraseña válida. | Cadena extensa al tope del límite de almacenamiento procesada sin generar recortes. |
+
+**Evidencia de Pruebas:**
+
+---
+
+#### 📊 Detalle de Ejecución: Caso 66 (Contraseña: Desborde Máximo)
+| ID | Descripción | Tipo | Estado | Defectos |
+| :--- | :--- | :--- | :--- | :--- |
+| **CP-R-030** | Contraseña de 41 caracteres (máximo+1) | Automatizado | **Exitoso** | No se encontraron defectos |
+
+| Resultado esperado | Resultado obtenido |
+| :--- | :--- |
+| oc_validate_length() retorna false, error en campo password. | Intercepción conforme de desborde mitigando problemas de truncamiento en columnas de BD. |
+
+**Evidencia de Pruebas:**
+
+---
+
+#### 📊 Detalle de Ejecución: Caso 67 (Contraseña Vacía)
+| ID | Descripción | Tipo | Estado | Defectos |
+| :--- | :--- | :--- | :--- | :--- |
+| **CP-R-031** | Contraseña vacía | Manual | **Exitoso** | No se encontraron defectos |
+
+| Resultado esperado | Resultado obtenido |
+| :--- | :--- |
+| oc_validate_length() retorna false, error en campo password. | La omisión de datos en el campo de seguridad impidió el procesamiento del registro. |
+
+**Evidencia de Pruebas:**
+
+---
+
+#### 📊 Detalle de Ejecución: Caso 68 (Complejidad: Falta Mayúscula)
+| ID | Descripción | Tipo | Estado | Defectos |
+| :--- | :--- | :--- | :--- | :--- |
+| **CP-R-032** | Sin mayúscula con regla activa | Automatizado | **Exitoso** | No se encontraron defectos |
+
+| Resultado esperado | Resultado obtenido |
+| :--- | :--- |
+| Error específico por falta de mayúscula. | El evaluador por expresiones regulares detuvo el alta por ausencia de caracteres capitales. |
+
+**Evidencia de Pruebas:**
+
+---
+
+#### 📊 Detalle de Ejecución: Caso 69 (Complejidad: Falta Minúscula)
+| ID | Descripción | Tipo | Estado | Defectos |
+| :--- | :--- | :--- | :--- | :--- |
+| **CP-R-033** | Sin minúscula con regla activa | Automatizado | **Exitoso** | No se encontraron defectos |
+
+| Resultado esperado | Resultado obtenido |
+| :--- | :--- |
+| Error específico por falta de minúscula. | El sistema arrojó la alerta esperada de forma correcta al validar la composición de la clave. |
+
+**Evidencia de Pruebas:**
+
+---
+
+#### 📊 Detalle de Ejecución: Caso 70 (Complejidad: Falta Número)
+| ID | Descripción | Tipo | Estado | Defectos |
+| :--- | :--- | :--- | :--- | :--- |
+| **CP-R-034** | Sin número con regla activa | Automatizado | **Exitoso** | No se encontraron defectos |
+
+| Resultado esperado | Resultado obtenido |
+| :--- | :--- |
+| Error específico por falta de número. | Entrada rechazada de forma segura por carecer de elementos numéricos integrados. |
+
+**Evidencia de Pruebas:**
+
+---
+
+#### 📊 Detalle de Ejecución: Caso 71 (Complejidad: Falta Símbolo)
+| ID | Descripción | Tipo | Estado | Defectos |
+| :--- | :--- | :--- | :--- | :--- |
+| **CP-R-035** | Sin símbolo con regla activa | Automatizado | **Exitoso** | No se encontraron defectos |
+
+| Resultado esperado | Resultado obtenido |
+| :--- | :--- |
+| Error específico por falta de símbolo. | El validador contuvo la clave al no emparejar símbolos especiales o de puntuación. |
+
+**Evidencia de Pruebas:**
+
+---
+
+#### 📊 Detalle de Ejecución: Caso 72 (Complejidad Complacida)
+| ID | Descripción | Tipo | Estado | Defectos |
+| :--- | :--- | :--- | :--- | :--- |
+| **CP-R-036** | Contraseña cumple todas las reglas activas | Automatizado | **Exitoso** | No se encontraron defectos |
+
+| Resultado esperado | Resultado obtenido |
+| :--- | :--- |
+| Sin errores de complejidad, contraseña válida. | String evaluado como seguro y apto para ser procesado por los drivers de encriptación. |
+
+**Evidencia de Pruebas:**
+
+---
+
+#### 📊 Detalle de Ejecución: Caso 73 (Omisión de Políticas de Privacidad)
+| ID | Descripción | Tipo | Estado | Defectos |
+| :--- | :--- | :--- | :--- | :--- |
+| **CP-R-037** | Registro sin aceptar Privacy Policy | Manual | **Exitoso** | No se encontraron defectos |
+
+| Resultado esperado | Resultado obtenido |
+| :--- | :--- |
+| Error con nombre del documento, registro bloqueado. | El sistema detuvo la creación de la cuenta debido a la falta de aceptación legal obligatoria. |
+
+**Evidencia de Pruebas:**
+
+---
+
+#### 📊 Detalle de Ejecución: Caso 74 (Aceptación de Políticas Conforme)
+| ID | Descripción | Tipo | Estado | Defectos |
+| :--- | :--- | :--- | :--- | :--- |
+| **CP-R-038** | Registro aceptando Privacy Policy | Manual | **Exitoso** | No se encontraron defectos |
+
+| Resultado esperado | Resultado obtenido |
+| :--- | :--- |
+| Sin error de términos, registro puede continuar. | Flujo de aprobación legal validado correctamente (`agree=1`), dando vía libre a la creación. |
+
+**Evidencia de Pruebas:**
+
+---
+
+#### 📊 Detalle de Ejecución: Caso 75 (Creación Completa y Exitosa)
+| ID | Descripción | Tipo | Estado | Defectos |
+| :--- | :--- | :--- | :--- | :--- |
+| **CP-R-039** | Registro exitoso con todos los datos válidos | Automatizado | **Exitoso** | No se encontraron defectos |
+
+| Resultado esperado | Resultado obtenido |
+| :--- | :--- |
+| Cliente creado en BD, email en minúsculas, redirige a account/success. | Ciclo transaccional completado: fila insertada con éxito y redirección del usuario al panel de bienvenida. |
+
+**Evidencia de Pruebas:**
+> Redirección final y visualización de la pantalla de confirmación exitosa de cuenta.
+
+---
+
+#### 📊 Detalle de Ejecución: Caso 76 (Criptografía de Contraseña)
+| ID | Descripción | Tipo | Estado | Defectos |
+| :--- | :--- | :--- | :--- | :--- |
+| **CP-R-040** | Contraseña almacenada como hash | Automatizado | **Exitoso** | No se encontraron defectos |
+
+| Resultado esperado | Resultado obtenido |
+| :--- | :--- |
+| BD almacena hash bcrypt, no el texto plano. password_verify() retorna true con la original. | Verificación de encriptación conforme; protección total del string plano en persistencia. |
+
+**Evidencia de Pruebas:**
+> Registro en BD mostrando la cadena encriptada de tipo `$2y$...` bajo el campo `password`.
+
+---
+
+#### 📊 Detalle de Ejecución: Caso 77 (Verificación de Diferencia de Hash)
+| ID | Descripción | Tipo | Estado | Defectos |
+| :--- | :--- | :--- | :--- | :--- |
+| **CP-R-041** | Hash es diferente al texto plano | Automatizado | **Exitoso** | No se encontraron defectos |
+
+| Resultado esperado | Resultado obtenido |
+| :--- | :--- |
+| hash !== 'MiPass123!', el hash es una cadena bcrypt diferente. | Asertividad confirmada: la cadena guardada difiere por completo de la clave de origen digitada. |
+
+**Evidencia de Pruebas:**
+> Resultado de prueba unitaria verificando la nula coincidencia de texto plano en base de datos.
+
+---
+
+#### 📊 Detalle de Ejecución: Caso 78 (Flujo de Aprobación Pendiente)
+| ID | Descripción | Tipo | Estado | Defectos |
+| :--- | :--- | :--- | :--- | :--- |
+| **CP-R-042** | Cuenta creada en estado pendiente con grupo que requiere aprobación | Automatizado | **Exitoso** | No se encontraron defectos |
+
+| Resultado esperado | Resultado obtenido |
+| :--- | :--- |
+| status=0 en BD, se genera registro de aprobación con addApproval(). | Bifurcación aplicada con éxito colocando al usuario en espera e insertando fila en cola de revisión. |
+
+**Evidencia de Pruebas:**
+> Inspección SQL mostrando registro del nuevo cliente en la tabla `customer_approval`.
+
+---
+
+#### 📊 Detalle de Ejecución: Caso 79 (Flujo de Aprobación Inmediata)
+| ID | Descripción | Tipo | Estado | Defectos |
+| :--- | :--- | :--- | :--- | :--- |
+| **CP-R-043** | Cuenta creada activa con grupo sin aprobación | Automatizado | **Exitoso** | No se encontraron defectos |
+
+| Resultado esperado | Resultado obtenido |
+| :--- | :--- |
+| status=1 en BD, cliente inicia sesión automáticamente. | Alta directa sin pasos de moderación; sesión generada automáticamente tras confirmación. |
+
+**Evidencia de Pruebas:**
+> Registro con `status=1` en tabla `customer` y paso inmediato al panel del cliente.
+
+---
+
+### 🔄 COMPONENTE 3: RECUPERACIÓN Y RESTABLECIMIENTO (CP-RC-001 al CP-RC-026)
+
+#### 📊 Detalle de Ejecución: Caso 80 (Pantalla Recuperación)
+| ID | Descripción | Tipo | Estado | Defectos |
+| :--- | :--- | :--- | :--- | :--- |
+| **CP-RC-001** | Acceso a pantalla de recuperación desde login | Manual | **Exitoso** | No se encontraron defectos |
+
+| Resultado esperado | Resultado obtenido |
+| :--- | :--- |
+| Sistema muestra pantalla de recuperación en account/forgotten con campo email. | El enlace redirigió al formulario de restablecimiento mostrando correctamente el input de correo. |
+
+**Evidencia de Pruebas:**
+> Interfaz visible de la sección "Forgotten Password" cargada de forma conforme.
+
+---
+
+#### 📊 Detalle de Ejecución: Caso 81 (Acceso Restringido Recuperación)
+| ID | Descripción | Tipo | Estado | Defectos |
+| :--- | :--- | :--- | :--- | :--- |
+| **CP-RC-002** | Cliente autenticado redirigido desde recuperación | Manual | **Exitoso** | No se encontraron defectos |
+
+| Resultado esperado | Resultado obtenido |
+| :--- | :--- |
+| Sistema redirige a account/account sin mostrar el formulario. | Interceptor protegió la ruta impidiendo el acceso a recuperación a cuentas ya logueadas. |
+
+**Evidencia de Pruebas:**
+> Redirección inmediata hacia el panel principal al intentar forzar el acceso a la ruta de recuperación.
+
+---
+
+#### 📊 Detalle de Ejecución: Caso 82 (Solicitud con Email Registrado)
+| ID | Descripción | Tipo | Estado | Defectos |
+| :--- | :--- | :--- | :--- | :--- |
+| **CP-RC-003** | Solicitar recuperación con email registrado | Manual | **Exitoso** | No se encontraron defectos |
+
+| Resultado esperado | Resultado obtenido |
+| :--- | :--- |
+| Sistema inicia proceso, genera token y redirige al login. | Proceso ejecutado con éxito: generación de clave temporal en BD y confirmación en pantalla. |
+
+**Evidencia de Pruebas:**
+> Mensaje de éxito informando que se ha enviado un enlace de confirmación al correo del usuario.
+
+---
+
+#### 📊 Detalle de Ejecución: Caso 83 (Solicitud con Email Inexistente)
+| ID | Descripción | Tipo | Estado | Defectos |
+| :--- | :--- | :--- | :--- | :--- |
+| **CP-RC-004** | Solicitar recuperación con email no registrado | Manual | **Exitoso** | No se encontraron defectos |
+
+| Resultado esperado | Resultado obtenido |
+| :--- | :--- |
+| Sistema muestra mensaje de error, no genera token. | Solicitud cancelada de forma segura al no encontrar registros coincidentes en la base de datos. |
+
+**Evidencia de Pruebas:**
+> Alerta en pantalla notificando que la dirección de correo no fue encontrada en los registros.
+
+---
+
+#### 📊 Detalle de Ejecución: Caso 84 (Solicitud con Email Vacío)
+| ID | Descripción | Tipo | Estado | Defectos |
+| :--- | :--- | :--- | :--- | :--- |
+| **CP-RC-005** | Solicitar recuperación con email vacío | Manual | **Exitoso** | No se encontraron defectos |
+
+| Resultado esperado | Resultado obtenido |
+| :--- | :--- |
+| Sistema rechaza con error de campo requerido. | El sistema arrojó la alerta esperada de forma correcta frenando el procesamiento de strings vacíos. |
+
+**Evidencia de Pruebas:**
+> Resaltado de validación obligatoria sobre el input de ingreso de correo electrónico.
+
+---
+
+#### 📊 Detalle de Ejecución: Caso 85 (Unicidad y Reemplazo de Token)
+| ID | Descripción | Tipo | Estado | Defectos |
+| :--- | :--- | :--- | :--- | :--- |
+| **CP-RC-006** | Generación de token de recuperación único | Automatizado | **Exitoso** | No se encontraron defectos |
+
+| Resultado esperado | Resultado obtenido |
+| :--- | :--- |
+| addToken() genera token de tipo 'password', elimina token previo del mismo tipo. | Purga transaccional exitosa; remoción de claves previas garantizando un solo token activo por cuenta. |
+
+**Evidencia de Pruebas:**
+> Consulta en BD demostrando la existencia de un único registro vigente tras múltiples solicitudes.
+
+---
+
+#### 📊 Detalle de Ejecución: Caso 86 (Longitud Token Recuperación)
+| ID | Descripción | Tipo | Estado | Defectos |
+| :--- | :--- | :--- | :--- | :--- |
+| **CP-RC-007** | Longitud exacta del token de recuperación | Automatizado | **Exitoso** | No se encontraron defectos |
+
+| Resultado esperado | Resultado obtenido |
+| :--- | :--- |
+| El token tiene exactamente 26 caracteres. | Conteo criptográfico arrojó coincidencia exacta con los 26 caracteres configurados en el core. |
+
+**Evidencia de Pruebas:**
+> Registro de traza de pruebas de software aprobando el tamaño de la cadena generada.
+
+---
+
+#### 📊 Detalle de Ejecución: Caso 87 (Concurrencia de Tokens)
+| ID | Descripción | Tipo | Estado | Defectos |
+| :--- | :--- | :--- | :--- | :--- |
+| **CP-RC-008** | Un solo token activo por cliente | Automatizado | **Exitoso** | No se encontraron defectos |
+
+| Resultado esperado | Resultado obtenido |
+| :--- | :--- |
+| addToken() elimina el token previo antes de insertar el nuevo, solo existe 1 token activo. | Control de concurrencia impidió la acumulación de múltiples llaves válidas para una misma cuenta. |
+
+**Evidencia de Pruebas:**
+> Sobreescritura exitosa de filas de autenticación temporal verificada por query SQL.
+
+---
+
+#### 📊 Detalle de Ejecución: Caso 88 (Redirección Post-Solicitud)
+| ID | Descripción | Tipo | Estado | Defectos |
+| :--- | :--- | :--- | :--- | :--- |
+| **CP-RC-009** | Redirección al login tras solicitud exitosa | Manual | **Exitoso** | No se encontraron defectos |
+
+| Resultado esperado | Resultado obtenido |
+| :--- | :--- |
+| Sistema redirige a account/login tras generar el token. | Flujo de enrutamiento limpio devolviendo al usuario al login tras el procesamiento del formulario. |
+
+**Evidencia de Pruebas:**
+> Redirección conforme y carga de la vista base de login con mensaje informativo.
+
+---
+
+#### 📊 Detalle de Ejecución: Caso 89 (Apertura de Formulario Reset)
+| ID | Descripción | Tipo | Estado | Defectos |
+| :--- | :--- | :--- | :--- | :--- |
+| **CP-RC-010** | Abrir formulario reset con código válido | Manual | **Exitoso** | No se encontraron defectos |
+
+| Resultado esperado | Resultado obtenido |
+| :--- | :--- |
+| Sistema muestra formulario para ingresar nueva contraseña. | Ficha URL decodificada correctamente, desbloqueando los inputs para la nueva contraseña. |
+
+**Evidencia de Pruebas:**
+> Pantalla de ingreso de nueva contraseña cargada de forma exitosa tras procesar un link válido.
+
+---
+
+#### 📊 Detalle de Ejecución: Caso 90 (Ficha Reset Inválida)
+| ID | Descripción | Tipo | Estado | Defectos |
+| :--- | :--- | :--- | :--- | :--- |
+| **CP-RC-011** | Código de reset inválido rechazado | Automatizado | **Exitoso** | No se encontraron defectos |
+
+| Resultado esperado | Resultado obtenido |
+| :--- | :--- |
+| Sistema invalida el token, muestra error y redirige al login. | Intento de uso de código falso bloqueado preventivamente; redirección inmediata aplicada. |
+
+**Evidencia de Pruebas:**
+> Rechazo del flujo al intentar inyectar la cadena `codigoinvalido` en los parámetros de la URL.
+
+---
+
+#### 📊 Detalle de Ejecución: Caso 91 (Ficha Reset Caducada)
+| ID | Descripción | Tipo | Estado | Defectos |
+| :--- | :--- | :--- | :--- | :--- |
+| **CP-RC-012** | Código de reset vencido (más de 10 min) rechazado | Automatizado | **Exitoso** | No se encontraron defectos |
+
+| Resultado esperado | Resultado obtenido |
+| :--- | :--- |
+| getTokenByCode() elimina el token expirado, sistema rechaza y redirige al login. | El control de tiempo identificó la inactividad de 11 minutos y purgó de forma segura el registro. |
+
+**Evidencia de Pruebas:**
+> Destrucción de la fila expirada en base de datos y redirección al área pública del sitio.
+
+---
+
+#### 📊 Detalle de Ejecución: Caso 92 (Ficha Reset en Ventana Útil)
+| ID | Descripción | Tipo | Estado | Defectos |
+| :--- | :--- | :--- | :--- | :--- |
+| **CP-RC-013** | Código válido dentro de los 10 minutos | Automatizado | **Exitoso** | No se encontraron defectos |
+
+| Resultado esperado | Resultado obtenido |
+| :--- | :--- |
+| getTokenByCode() retorna el token, sistema muestra formulario de reset. | Validación conforme al datar el token de hace 9 minutos, permitiendo el ingreso al cambio. |
+
+**Evidencia de Pruebas:**
+> Carga exitosa del formulario al encontrarse dentro del margen temporal permitido.
+
+---
+
+#### 📊 Detalle de Ejecución: Caso 93 (Expiración en Límite Exacto)
+| ID | Descripción | Tipo | Estado | Defectos |
+| :--- | :--- | :--- | :--- | :--- |
+| **CP-RC-014** | Token expira exactamente a los 10 minutos | Automatizado | **Exitoso** | No se encontraron defectos |
+
+| Resultado esperado | Resultado obtenido |
+| :--- | :--- |
+| DATE_ADD(date_added, INTERVAL 10 MINUTE) = NOW(), token eliminado como expirado. | El sistema arrojó la alerta esperada de forma correcta al cumplirse el minuto diez de forma exacta. |
+
+**Evidencia de Pruebas:**
+> Bloqueo del proceso por caducidad en el límite exacto del intervalo de tiempo configurado.
+
+---
+
+#### 📊 Detalle de Ejecución: Caso 94 (Vigencia en Límite Superior)
+| ID | Descripción | Tipo | Estado | Defectos |
+| :--- | :--- | :--- | :--- | :--- |
+| **CP-RC-015** | Token válido a los 9 minutos | Automatizado | **Exitoso** | No se encontraron defectos |
+
+| Resultado esperado | Resultado obtenido |
+| :--- | :--- |
+| Token no expirado, getTokenByCode() lo retorna correctamente. | Evaluación matemática positiva confirmando la existencia de tiempo de gracia restante. |
+
+**Evidencia de Pruebas:**
+> Aprobación y retorno conforme del registro de autenticación por marcas de tiempo en BD.
+
+---
+
+#### 📊 Detalle de Ejecución: Caso 95 (Protección de Envío de Nueva Clave)
+| ID | Descripción | Tipo | Estado | Defectos |
+| :--- | :--- | :--- | :--- | :--- |
+| **CP-RC-016** | Cambio de contraseña protegido con reset_token de sesión | Automatizado | **Exitoso** | No se encontraron defectos |
+
+| Resultado esperado | Resultado obtenido |
+| :--- | :--- |
+| POST de nueva contraseña sin reset_token en sesión | Sistema interceptó y bloqueó el intento de guardado directo evadiendo el paso de validación. |
+
+**Evidencia de Pruebas:**
+> Intento de inyección remota bloqueado con código HTTP 403 / Redirección segura.
+
+---
+
+#### 📊 Detalle de Ejecución: Caso 96 (Nueva Clave: Mínimo Exacto)
+| ID | Descripción | Tipo | Estado | Defectos |
+| :--- | :--- | :--- | :--- | :--- |
+| **CP-RC-017** | Nueva contraseña con longitud mínima exacta | Manual | **Exitoso** | No se encontraron defectos |
+
+| Resultado esperado | Resultado obtenido |
+| :--- | :--- |
+| oc_validate_length() retorna true, longitud válida. | El nuevo string cumplió con la medida base inferior permitida por la configuración del sistema. |
+
+**Evidencia de Pruebas:**
+> Formulario procesando la nueva contraseña de tamaño mínimo de forma correcta.
+
+---
+
+#### 📊 Detalle de Ejecución: Caso 97 (Nueva Clave: Tamaño Insuficiente)
+| ID | Descripción | Tipo | Estado | Defectos |
+| :--- | :--- | :--- | :--- | :--- |
+| **CP-RC-018** | Nueva contraseña por debajo del mínimo | Manual | **Exitoso** | No se encontraron defectos |
+
+| Resultado esperado | Resultado obtenido |
+| :--- | :--- |
+| oc_validate_length() retorna false, error de longitud. | El validador detuvo la actualización exigiendo una cadena de mayor extensión. |
+
+**Evidencia de Pruebas:**
+> Alerta inline notificando que la nueva clave no cumple con la extensión mínima obligatoria.
+
+---
+
+#### 📊 Detalle de Ejecución: Caso 98 (Nueva Clave: Complejidad Conforme)
+| ID | Descripción | Tipo | Estado | Defectos |
+| :--- | :--- | :--- | :--- | :--- |
+| **CP-RC-019** | Nueva contraseña cumple todas las reglas activas | Automatizado | **Exitoso** | No se encontraron defectos |
+
+| Resultado esperado | Resultado obtenido |
+| :--- | :--- |
+| Sin errores de complejidad, contraseña válida para el reset. | La clave provista sorteó con éxito la totalidad de validaciones estructurales requeridas. |
+
+**Evidencia de Pruebas:**
+> Aprobación del string robusto para iniciar el ciclo final de guardado y hash.
+
+---
+
+#### 📊 Detalle de Ejecución: Caso 99 (Nueva Clave: Falta Símbolo)
+| ID | Descripción | Tipo | Estado | Defectos |
+| :--- | :--- | :--- | :--- | :--- |
+| **CP-RC-020** | Nueva contraseña sin símbolo con regla activa | Automatizado | **Exitoso** | No se encontraron defectos |
+
+| Resultado esperado | Resultado obtenido |
+| :--- | :--- |
+| Error específico por falta de símbolo. | Modificación cancelada debido a la ausencia de elementos especiales obligatorios. |
+
+**Evidencia de Pruebas:**
+> Mensaje indicando la obligatoriedad de añadir un carácter especial en el cambio de clave.
+
+---
+
+#### 📊 Detalle de Ejecución: Caso 100 (Confirmación Coincidente)
+| ID | Descripción | Tipo | Estado | Defectos |
+| :--- | :--- | :--- | :--- | :--- |
+| **CP-RC-021** | Confirmación coincide con nueva contraseña | Manual | **Exitoso** | No se encontraron defectos |
+
+| Resultado esperado | Resultado obtenido |
+| :--- | :--- |
+| Sin error de confirmation, proceso puede continuar. | Verificación de simetría exitosa entre ambos campos de entrada de contraseñas. |
+
+**Evidencia de Pruebas:**
+> Campos validados conforme habilitando el envío final del formulario de actualización.
+
+---
+
+#### 📊 Detalle de Ejecución: Caso 101 (Confirmación Asimétrica)
+| ID | Descripción | Tipo | Estado | Defectos |
+| :--- | :--- | :--- | :--- | :--- |
+| **CP-RC-022** | Confirmación no coincide con nueva contraseña | Manual | **Exitoso** | No se encontraron defectos |
+
+| Resultado esperado | Resultado obtenido |
+| :--- | :--- |
+| Error: la confirmación no coincide con la nueva contraseña. | El sistema arrojó la alerta esperada de forma correcta al detectar discordancia en el string. |
+
+**Evidencia de Pruebas:**
+> Alerta inline indicando que las contraseñas ingresadas no coinciden entre sí.
+
+---
+
+#### 📊 Detalle de Ejecución: Caso 102 (Confirmación Vacía)
+| ID | Descripción | Tipo | Estado | Defectos |
+| :--- | :--- | :--- | :--- | :--- |
+| **CP-RC-023** | Confirmación vacía | Manual | **Exitoso** | No se encontraron defectos |
+
+| Resultado esperado | Resultado obtenido |
+| :--- | :--- |
+| Error: campo de confirmación requerido. | La omisión del segundo campo bloqueó la actualización por reglas de seguridad de formulario. |
+
+**Evidencia de Pruebas:**
+> Input de confirmación destacado con alerta de campo obligatorio faltante.
+
+---
+
+#### 📊 Detalle de Ejecución: Caso 103 (Persistencia del Cambio)
+| ID | Descripción | Tipo | Estado | Defectos |
+| :--- | :--- | :--- | :--- | :--- |
+| **CP-RC-024** | Contraseña actualizada correctamente tras reset válido | Automatizado | **Exitoso** | No se encontraron defectos |
+
+| Resultado esperado | Resultado obtenido |
+| :--- | :--- |
+| editPassword() actualiza el hash en BD, login con nueva contraseña es exitoso. | Inyección y guardado exitoso del nuevo hash en la base de datos reemplazando el registro anterior. |
+
+**Evidencia de Pruebas:**
+> Inicio de sesión exitoso usando las nuevas credenciales modificadas tras el reset.
+
+---
+
+#### 📊 Detalle de Ejecución: Caso 104 (Destrucción de Ficha Usada)
+| ID | Descripción | Tipo | Estado | Defectos |
+| :--- | :--- | :--- | :--- | :--- |
+| **CP-RC-025** | Token de reset eliminado tras uso exitoso | Automatizado | **Exitoso** | No se encontraron defectos |
+
+| Resultado esperado | Resultado obtenido |
+| :--- | :--- |
+| deleteTokenByCode() elimina el token, no puede usarse nuevamente. | Destrucción inmediata del registro temporal en BD tras consolidarse la reestructuración. |
+
+**Evidencia de Pruebas:**
+> Ejecución de la función purga confirmada por la ausencia de filas en tablas relacionales.
+
+---
+
+#### 📊 Detalle de Ejecución: Caso 105 (Prevención de Replay Attack)
+| ID | Descripción | Tipo | Estado | Defectos |
+| :--- | :--- | :--- | :--- | :--- |
+| **CP-RC-026** | Token ya usado no puede reutilizarse | Automatizado | **Exitoso** | No se encontraron defectos |
+
+| Resultado esperado | Resultado obtenido |
+| :--- | :--- |
+| getTokenByCode() no retorna el token (ya fue eliminado), sistema rechaza. | Bloqueo estricto ante intentos de reutilización del mismo link de recuperación. |
+
+**Evidencia de Pruebas:**
+> Intento de re-ingreso al enlace devolviendo un rebote directo hacia la página de login.
+
+---
+
+### ✉️ COMPONENTE 4: CORREOS Y ALERTAS (CP-E-001 al CP-E-009)
+
+#### 📊 Detalle de Ejecución: Caso 106 (Envío de Correo de Bienvenida)
+| ID | Descripción | Tipo | Estado | Defectos |
+| :--- | :--- | :--- | :--- | :--- |
+| **CP-E-001** | Envío de correo de bienvenida tras registro exitoso | Automatizado | **Exitoso** | No se encontraron defectos |
+
+| Resultado esperado | Resultado obtenido |
+| :--- | :--- |
+| Se envía correo al email del cliente registrado. | El motor de correo procesó y despachó la plantilla hacia la bandeja de entrada correspondiente. |
+
+**Evidencia de Pruebas:**
+> Log de transacciones SMTP confirmando salida de correo hacia la dirección del cliente.
+
+---
+
+#### 📊 Detalle de Ejecución: Caso 107 (Tolerancia a Driver de Correo Desactivado)
+| ID | Descripción | Tipo | Estado | Defectos |
+| :--- | :--- | :--- | :--- | :--- |
+| **CP-E-002** | Sin correo si motor no está configurado | Automatizado | **Exitoso** | No se encontraron defectos |
+
+| Resultado esperado | Resultado obtenido |
+| :--- | :--- |
+| No se genera error, el registro procede sin enviar correo. | Excepción controlada en el bloque catch; la cuenta se creó ignorando el envío fallido. |
+
+**Evidencia de Pruebas:**
+> Registro de usuario completado de forma limpia a pesar de contar con el driver SMTP deshabilitado.
+
+---
+
+#### 📊 Detalle de Ejecución: Caso 108 (Hipervínculos en Correos)
+| ID | Descripción | Tipo | Estado | Defectos |
+| :--- | :--- | :--- | :--- | :--- |
+| **CP-E-003** | Correo incluye enlace de login | Manual | **Exitoso** | No se encontraron defectos |
+
+| Resultado esperado | Resultado obtenido |
+| :--- | :--- |
+| El cuerpo del correo contiene un enlace funcional a la página de login. | Renderización limpia de la plantilla HTML portando la URL absoluta de redirección al sitio. |
+
+**Evidencia de Pruebas:**
+> Captura del correo electrónico recibido portando el link funcional hacia `account/login`.
+
+---
+
+#### 📊 Detalle de Ejecución: Caso 109 (Notificación de Cuenta Pendiente)
+| ID | Descripción | Tipo | Estado | Defectos |
+| :--- | :--- | :--- | :--- | :--- |
+| **CP-E-004** | Correo indica cuenta pendiente de aprobación | Automatizado | **Exitoso** | No se encontraron defectos |
+
+| Resultado esperado | Resultado obtenido |
+| :--- | :--- |
+| El correo indica explícitamente que la cuenta requiere aprobación del administrador. | El sistema inyectó dinámicamente la cláusula de restricción por la naturaleza del grupo. |
+
+**Evidencia de Pruebas:**
+> Cuerpo del mensaje recibido portando el aviso de revisión obligatoria de administración.
+
+---
+
+#### 📊 Detalle de Ejecución: Caso 110 (Notificación de Acceso Inmediato)
+| ID | Descripción | Tipo | Estado | Defectos |
+| :--- | :--- | :--- | :--- | :--- |
+| **CP-E-005** | Correo no indica aprobación para cuentas activas | Automatizado | **Exitoso** | No se encontraron defectos |
+
+| Resultado esperado | Resultado obtenido |
+| :--- | :--- |
+| El correo no menciona aprobación pendiente, indica acceso inmediato. | Despacho de la plantilla estándar confirmando operatividad total e inmediata de la cuenta. |
+
+**Evidencia de Pruebas:**
+> Captura del correo de bienvenida limpio de advertencias de moderación.
+
+---
+
+#### 📊 Detalle de Ejecución: Caso 111 (Alerta Principal de Administración)
+| ID | Descripción | Tipo | Estado | Defectos |
+| :--- | :--- | :--- | :--- | :--- |
+| **CP-E-006** | Alerta enviada al admin con alerta habilitada | Automatizado | **Exitoso** | No se encontraron defectos |
+
+| Resultado esperado | Resultado obtenido |
+| :--- | :--- |
+| Se envía correo de alerta al correo principal del administrador. | El trigger de creación disparó de forma complementaria la alerta hacia el email maestro del sistema. |
+
+**Evidencia de Pruebas:**
+> Log de salida SMTP portando la notificación de nueva cuenta enviada a la casilla de administración.
+
+---
+
+#### 📊 Detalle de Ejecución: Caso 112 (Alerta de Administración Deshabilitada)
+| ID | Descripción | Tipo | Estado | Defectos |
+| :--- | :--- | :--- | :--- | :--- |
+| **CP-E-007** | Sin alerta al admin cuando está deshabilitada | Automatizado | **Exitoso** | No se encontraron defectos |
+
+| Resultado esperado | Resultado obtenido |
+| :--- | :--- |
+| No se envía correo al administrador, sin errores. | El sistema omitió la sub-rutina de forma limpia al detectar el flag de configuración en apagado. |
+
+**Evidencia de Pruebas:**
+> Creación de usuario completada omitiendo alertas al administrador de manera programada.
+
+---
+
+#### 📊 Detalle de Ejecución: Caso 113 (Alertas Administrativas Secundarias)
+| ID | Descripción | Tipo | Estado | Defectos |
+| :--- | :--- | :--- | :--- | :--- |
+| **CP-E-008** | Alerta enviada a correos administrativos adicionales válidos | Automatizado | **Exitoso** | No se encontraron defectos |
+
+| Resultado esperado | Resultado obtenido |
+| :--- | :--- |
+| Se envía alerta a cada correo administrativo adicional válido. | Procesamiento en bucle recorriendo y despachando correos a las casillas secundarias configuradas. |
+
+**Evidencia de Pruebas:**
+> Traza de logs SMTP confirmando envíos concurrentes a las cuentas de soporte adicionales.
+
+---
+
+#### 📊 Detalle de Ejecución: Caso 114 (Tolerancia a Correos Secundarios Inválidos)
+| ID | Descripción | Tipo | Estado | Defectos |
+| :--- | :--- | :--- | :--- | :--- |
+| **CP-E-009** | Correos adicionales inválidos no generan error crítico | Automatizado | **Exitoso** | No se encontraron defectos |
+
+| Resultado esperado | Resultado obtenido |
+| :--- | :--- |
+| Sistema ignora correos inválidos y envía a los válidos sin generar error crítico. | Filtrado preventivo omitió strings corruptos en la lista, completando los envíos útiles sin romper la ejecución. |
+
+**Evidencia de Pruebas:**
+> Registro transaccional exitoso demostrando el descarte de direcciones erróneas sin afectar la experiencia de usuario.
+
+
