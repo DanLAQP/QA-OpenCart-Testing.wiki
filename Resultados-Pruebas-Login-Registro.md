@@ -219,3 +219,18 @@
 
 **Evidencia de Pruebas:**
 <img width="604" height="89" alt="image" src="https://github.com/user-attachments/assets/b541cc41-34b7-4cb9-b4be-c1769e27a5ed" />
+
+---
+
+#### 📊 Detalle de Ejecución: Caso 15 (Bloqueo de Cuenta por Límite)
+| ID | Descripción | Tipo | Estado | Defectos |
+| :--- | :--- | :--- | :--- | :--- |
+| **CP-L-015** | Bloqueo al alcanzar el límite de intentos | Manual | **Exitoso** | No se encontraron defectos |
+
+| Resultado esperado | Resultado obtenido |
+| :--- | :--- |
+| Se muestra mensaje error_attempts, el login es bloqueado. | Al 5to intento fallido consecutivo, el sistema cerró el acceso mostrando la alerta de bloqueo. |
+
+**Evidencia de Pruebas:**
+
+<img width="370" height="240" alt="image" src="https://github.com/user-attachments/assets/89d66e46-b2e6-4265-b8f3-a33830983a0d" />
