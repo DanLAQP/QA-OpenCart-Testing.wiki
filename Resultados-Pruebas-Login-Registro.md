@@ -156,4 +156,20 @@
 
 <img width="182" height="18" alt="image" src="https://github.com/user-attachments/assets/a161be4e-6fb8-460b-a8ba-faf9f00931b2" />
 
+---
+
+#### 📊 Detalle de Ejecución: Caso 11 (Login sin Token CSRF)
+| ID | Descripción | Tipo | Estado | Defectos |
+| :--- | :--- | :--- | :--- | :--- |
+| **CP-L-011** | Login sin login_token en la URL | Automatizado | **Exitoso** | No se encontraron defectos |
+
+| Resultado esperado | Resultado obtenido |
+| :--- | :--- |
+| Sistema rechaza el intento y redirige a account/login sin procesar credenciales. | Al enviar una petición POST omitiendo el parámetro obligatorio de control, el sistema abortó el proceso transaccional de autenticación de forma segura, respondiendo con un código HTTP 302 de redirección inmediata. |
+
+**Evidencia de Pruebas:**
+
+<img width="218" height="76" alt="image" src="https://github.com/user-attachments/assets/7e49b371-a3c5-4dec-81eb-1e9c20b5b035" />
+<img width="270" height="392" alt="image" src="https://github.com/user-attachments/assets/497f47d9-5b1d-498b-81bd-6c5c2fd8adce" />
+<img width="318" height="399" alt="image" src="https://github.com/user-attachments/assets/7eaab7bf-f67b-4cdc-9e8a-3d5b53b8dda0" />
 
