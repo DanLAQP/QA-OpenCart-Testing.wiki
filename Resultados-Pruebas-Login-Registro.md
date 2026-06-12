@@ -234,3 +234,23 @@
 **Evidencia de Pruebas:**
 
 <img width="370" height="240" alt="image" src="https://github.com/user-attachments/assets/89d66e46-b2e6-4265-b8f3-a33830983a0d" />
+<img width="274" height="25" alt="image" src="https://github.com/user-attachments/assets/48107b66-0559-4c65-997a-3352c2e3c946" />
+
+---
+
+#### 📊 Detalle de Ejecución: Caso 16 (Sin Bloqueo bajo el Límite)
+| ID | Descripción | Tipo | Estado | Defectos |
+| :--- | :--- | :--- | :--- | :--- |
+| **CP-L-016** | Sin bloqueo con intentos por debajo del límite | Manual | **Exitoso** | No se encontraron defectos |
+
+| Resultado esperado | Resultado obtenido |
+| :--- | :--- |
+| El sistema no bloquea, permite intentar login. | Con 4 intentos fallidos el sistema se mantuvo abierto a recibir credenciales. |
+
+**Evidencia de Pruebas:**
+
+<img width="240" height="355" alt="image" src="https://github.com/user-attachments/assets/841bc249-a8c4-4764-93ab-e571354a05d3" />
+<img width="375" height="93" alt="image" src="https://github.com/user-attachments/assets/b94fa48b-0965-4880-8f06-47dd64bfa44d" />
+<img width="272" height="31" alt="image" src="https://github.com/user-attachments/assets/de8e0500-8750-4e1e-8a16-7f9f9edb8117" />
+
+
