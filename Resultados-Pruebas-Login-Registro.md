@@ -30,3 +30,18 @@
 **Evidencia de Pruebas:**
 <img width="403" height="689" alt="Captura de pantalla 2026-06-11 202900" src="https://github.com/user-attachments/assets/11c25e87-5cb9-468b-8dd9-727de51ef539" />
 
+---
+
+#### 📊 Detalle de Ejecución: Caso 3 (Credenciales Válidas)
+| ID | Descripción | Tipo | Estado | Defectos |
+| :--- | :--- | :--- | :--- | :--- |
+| **CP-L-003** | Login exitoso con credenciales válidas | Automatizado | **Exitoso** | No se encontraron defectos |
+
+| Resultado esperado | Resultado obtenido |
+| :--- | :--- |
+| Autenticación exitosa, sesión creada, redirige a account/account con customer_token. | Token de sesión generado e inicio de sesión completado satisfactoriamente. |
+
+**Evidencia de Pruebas:**
+
+<img width="441" height="342" alt="Captura de pantalla 2026-06-11 203234" src="https://github.com/user-attachments/assets/6b5c09a8-2d57-4fbc-8b7f-a84915adc076" />
+<img width="266" height="552" alt="image" src="https://github.com/user-attachments/assets/72d9b8a9-341d-43fa-a917-f91e0d7e40e8" />
