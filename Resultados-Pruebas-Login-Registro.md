@@ -461,3 +461,121 @@
 
 <img width="1000" height="413" alt="image" src="https://github.com/user-attachments/assets/43118953-4243-400f-b8d4-d70c84e3f118" />
 <img width="300" height="38" alt="image" src="https://github.com/user-attachments/assets/d4e87b70-856f-4d8b-8fff-369d257463f7" />
+
+---
+
+#### 📊 Detalle de Ejecución: Caso 30 (Limpieza de Sesión Checkout)
+| ID | Descripción | Tipo | Estado | Defectos |
+| :--- | :--- | :--- | :--- | :--- |
+| **CP-L-030** | Datos de checkout previos se eliminan al hacer login | Automatizado | **Exitoso** | No se encontraron defectos |
+
+| Resultado esperado | Resultado obtenido |
+| :--- | :--- |
+| order_id, shipping_method, payment_method y variantes eliminados de sesión. | Limpieza profunda de variables de compra previas ejecutada exitosamente por seguridad transaccional. |
+
+**Evidencia de Pruebas:**
+<img width="1193" height="791" alt="image" src="https://github.com/user-attachments/assets/921c5e53-7f36-4556-9a10-1124fbf64679" />
+<img width="1285" height="878" alt="image" src="https://github.com/user-attachments/assets/7acc2939-fc34-41fc-ab3c-7396fa687b2d" />
+<img width="1285" height="878" alt="image" src="https://github.com/user-attachments/assets/a0f6b69a-2b50-45c3-801b-53b4acd5d5d0" />
+<img width="543" height="64" alt="image" src="https://github.com/user-attachments/assets/d92c1952-b84b-49c7-aefa-35a8441c4895" />
+<img width="1211" height="493" alt="image" src="https://github.com/user-attachments/assets/137886a1-ddb6-4410-8a22-01b5d480efc9" />
+
+
+---
+
+#### 📊 Detalle de Ejecución: Caso 31 (Redirección Interna Válida)
+| ID | Descripción | Tipo | Estado | Defectos |
+| :--- | :--- | :--- | :--- | :--- |
+| **CP-L-031** | Redirección a URL válida del sitio tras login | Manual | **Exitoso** | No se encontraron defectos |
+
+| Resultado esperado | Resultado obtenido |
+| :--- | :--- |
+| Sistema redirige a la URL + customer_token (str_starts_with verifica dominio). | El sistema validó el dominio seguro y transfirió al usuario al destino solicitado adjuntando la clave de seguridad. |
+
+**Evidencia de Pruebas:**
+
+<img width="1087" height="608" alt="image" src="https://github.com/user-attachments/assets/7099ca69-44eb-41a5-a875-14aeb6d5ac4a" />
+<img width="425" height="331" alt="image" src="https://github.com/user-attachments/assets/7f5bf7af-5b01-4437-a6ce-ba8e3b605c65" />
+<img width="1110" height="495" alt="image" src="https://github.com/user-attachments/assets/ff14e431-815b-44e6-aff9-f7b6295a3549" />
+---
+
+#### 📊 Detalle de Ejecución: Caso 32 (Bloqueo de Open Redirect)
+| ID | Descripción | Tipo | Estado | Defectos |
+| :--- | :--- | :--- | :--- | :--- |
+| **CP-L-032** | URL de retorno de dominio externo es ignorada | Manual | **Exitoso** | No se encontraron defectos |
+
+| Resultado esperado | Resultado obtenido |
+| :--- | :--- |
+| Sistema ignora el redirect externo y redirige a account/account. | El sistema arrojó la alerta esperada de forma correcta anulando la inyección maliciosa externa. |
+
+**Evidencia de Pruebas:**
+
+<img width="630" height="37" alt="image" src="https://github.com/user-attachments/assets/1deec87c-1697-40e3-a8ae-4c4df87be8bb" />
+<img width="1088" height="597" alt="image" src="https://github.com/user-attachments/assets/412406b7-359e-4be9-9364-df74e992a868" />
+<img width="820" height="772" alt="image" src="https://github.com/user-attachments/assets/f4ee9fe4-4516-4ab8-962e-0dcaf061f744" />
+
+
+---
+
+#### 📊 Detalle de Ejecución: Caso 33 (Redirección por Defecto)
+| ID | Descripción | Tipo | Estado | Defectos |
+| :--- | :--- | :--- | :--- | :--- |
+| **CP-L-033** | Redirección por defecto a account/account | Manual | **Exitoso** | No se encontraron defectos |
+
+| Resultado esperado | Resultado obtenido |
+| :--- | :--- |
+| Sistema redirige a account/account con language y customer_token en la URL. | Al no existir variables de destino intermedias se enrutó a la raíz del panel base. |
+
+**Evidencia de Pruebas:**
+
+<img width="857" height="741" alt="image" src="https://github.com/user-attachments/assets/a6664dc5-84f6-4829-bada-b24fb26804dc" />
+
+
+---
+
+#### 📊 Detalle de Ejecución: Caso 34 (Auditoría Activa)
+| ID | Descripción | Tipo | Estado | Defectos |
+| :--- | :--- | :--- | :--- | :--- |
+| **CP-L-034** | Actividad de login registrada con auditoría activa | Automatizado | **Exitoso** | No se encontraron defectos |
+
+| Resultado esperado | Resultado obtenido |
+| :--- | :--- |
+| Se registra actividad de login en el sistema de auditoría. | El disparador del observer `event/activity` persistió el inicio de sesión en las tablas globales. |
+
+**Evidencia de Pruebas:**
+<img width="885" height="65" alt="image" src="https://github.com/user-attachments/assets/411b2ec5-3857-44f3-a288-46d93e61d2cd" />
+
+
+
+---
+
+#### 📊 Detalle de Ejecución: Caso 35 (Cierre de Sesión Completo)
+| ID | Descripción | Tipo | Estado | Defectos |
+| :--- | :--- | :--- | :--- | :--- |
+| **CP-L-035** | Logout destruye la sesión del cliente | Manual | **Exitoso** | No se encontraron defectos |
+
+| Resultado esperado | Resultado obtenido |
+| :--- | :--- |
+| Sesión destruida, customer_token invalidado, cliente redirigido. | Ejecución del ciclo de destrucción de cookies de sesión y borrado de tokens de navegación. |
+
+**Evidencia de Pruebas:**
+<img width="202" height="197" alt="image" src="https://github.com/user-attachments/assets/9e5b2576-1175-4049-9ab4-03d914c44c5b" />
+<img width="898" height="257" alt="image" src="https://github.com/user-attachments/assets/382caa5f-ae1f-42c0-8b6b-468c73b7af12" />
+
+
+
+---
+
+#### 📊 Detalle de Ejecución: Caso 36 (Protección de Rutas tras Logout)
+| ID | Descripción | Tipo | Estado | Defectos |
+| :--- | :--- | :--- | :--- | :--- |
+| **CP-L-036** | Acceso a rutas protegidas tras logout es denegado | Manual | **Exitoso** | No se encontraron defectos |
+
+| Resultado esperado | Resultado obtenido |
+| :--- | :--- |
+| Sistema redirige a account/login sin mostrar datos privados. | El sistema arrojó la alerta esperada de forma correcta bloqueando el acceso al historial por falta de privilegios activos. |
+
+**Evidencia de Pruebas:**
+
+<img width="1442" height="668" alt="image" src="https://github.com/user-attachments/assets/71200265-402a-40a5-a150-2adbcfa35008" />
+
