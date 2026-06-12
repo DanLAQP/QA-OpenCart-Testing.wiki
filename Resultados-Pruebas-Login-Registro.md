@@ -595,6 +595,9 @@
 
 **Evidencia de Pruebas:**
 
+<img width="908" height="820" alt="image" src="https://github.com/user-attachments/assets/a1599ecd-f491-478f-8d91-4db9081f7c8c" />
+
+
 ---
 
 #### 📊 Detalle de Ejecución: Caso 38 (Registro con Sesión Activa)
@@ -608,6 +611,10 @@
 
 **Evidencia de Pruebas:**
 
+<img width="1125" height="98" alt="image" src="https://github.com/user-attachments/assets/27180a6c-6dee-46d3-9ecc-22c3efde8482" />
+<img width="297" height="702" alt="image" src="https://github.com/user-attachments/assets/129142f0-ef0e-42c5-8b1e-2db17afd7589" />
+
+
 ---
 
 #### 📊 Detalle de Ejecución: Caso 39 (Token CSRF Registro)
@@ -620,6 +627,9 @@
 | Se genera register_token de exactamente 26 caracteres en sesión. | Cadena única inyectada exitosamente en el contexto de carga del formulario de registro. |
 
 **Evidencia de Pruebas:**
+<img width="329" height="34" alt="image" src="https://github.com/user-attachments/assets/0bc719d8-160e-4131-9711-b61ebd3b5891" />
+
+
 
 ---
 
@@ -633,6 +643,12 @@
 | Sistema redirige a account/register sin procesar los datos. | Envío crudo vía POST interceptado y descartado por fallas en la validación de seguridad contra CSRF. |
 
 **Evidencia de Pruebas:**
+
+<img width="264" height="85" alt="image" src="https://github.com/user-attachments/assets/631d9bd0-ae19-43e1-a854-1ad57fca31b6" />
+<img width="545" height="655" alt="image" src="https://github.com/user-attachments/assets/de98318d-36eb-411b-854b-dc5a12540e2a" />
+<img width="700" height="806" alt="image" src="https://github.com/user-attachments/assets/74b32f3a-bffe-41c9-8f43-d525a40a679a" />
+
+
 
 ---
 
