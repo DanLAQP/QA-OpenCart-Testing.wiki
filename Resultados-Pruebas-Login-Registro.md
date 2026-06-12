@@ -169,7 +169,22 @@
 
 **Evidencia de Pruebas:**
 
-<img width="218" height="76" alt="image" src="https://github.com/user-attachments/assets/7e49b371-a3c5-4dec-81eb-1e9c20b5b035" />
-<img width="270" height="392" alt="image" src="https://github.com/user-attachments/assets/497f47d9-5b1d-498b-81bd-6c5c2fd8adce" />
+<img width="250" height="80" alt="image" src="https://github.com/user-attachments/assets/dea4b228-0c66-45c6-a96a-a0aff5da2e7a" /><img width="270" height="392" alt="image" src="https://github.com/user-attachments/assets/497f47d9-5b1d-498b-81bd-6c5c2fd8adce" />
 <img width="318" height="399" alt="image" src="https://github.com/user-attachments/assets/7eaab7bf-f67b-4cdc-9e8a-3d5b53b8dda0" />
 
+---
+
+#### 📊 Detalle de Ejecución: Caso 12 (Token CSRF Incorrecto)
+| ID | Descripción | Tipo | Estado | Defectos |
+| :--- | :--- | :--- | :--- | :--- |
+| **CP-L-012** | Login con login_token incorrecto | Automatizado | **Exitoso** | No se encontraron defectos |
+
+| Resultado esperado | Resultado obtenido |
+| :--- | :--- |
+| Sistema rechaza el intento y redirige a account/login. | El sistema detectó la anomalía/falsificación del token y rebotó la solicitud. |
+
+**Evidencia de Pruebas:**
+
+<img width="231" height="64" alt="image" src="https://github.com/user-attachments/assets/b9ba1216-9445-4f3f-a710-1a21fbacd82b" />
+<img width="244" height="366" alt="image" src="https://github.com/user-attachments/assets/541b4a50-88cc-4a54-b666-0baabdcfd6b4" />
+<img width="242" height="376" alt="image" src="https://github.com/user-attachments/assets/a1264d70-881d-458d-9229-f8afb1011ab6" />
