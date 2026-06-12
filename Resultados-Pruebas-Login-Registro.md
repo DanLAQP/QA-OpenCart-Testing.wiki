@@ -427,4 +427,37 @@
 
 **Evidencia de Pruebas:**
 
+<img width="724" height="608" alt="image" src="https://github.com/user-attachments/assets/a176bb55-52f1-4d81-b86b-619cf8978ed7" />
 
+---
+
+
+#### 📊 Detalle de Ejecución: Caso 28 (Fusión de Lista de Deseos)
+| ID | Descripción | Tipo | Estado | Defectos |
+| :--- | :--- | :--- | :--- | :--- |
+| **CP-L-028** | Fusión de wishlist anónima al hacer login | Automatizado | **Exitoso** | No se encontraron defectos |
+
+| Resultado esperado | Resultado obtenido |
+| :--- | :--- |
+| addWishlist() migra product_id=5 a la cuenta y la wishlist de sesión queda vacía. | El ítem flotante en sesión se guardó permanentemente en la base de datos de la cuenta. |
+
+**Evidencia de Pruebas:**
+
+<img width="573" height="101" alt="image" src="https://github.com/user-attachments/assets/2430d4de-daf1-452d-90cd-fecc495c5630" />
+<img width="918" height="249" alt="image" src="https://github.com/user-attachments/assets/08888281-8a95-4ad9-9587-53ac3ee8d3a9" />
+
+---
+
+#### 📊 Detalle de Ejecución: Caso 29 (Login sin Lista Anónima)
+| ID | Descripción | Tipo | Estado | Defectos |
+| :--- | :--- | :--- | :--- | :--- |
+| **CP-L-029** | Login sin wishlist anónima no genera error | Automatizado | **Exitoso** | No se encontraron defectos |
+
+| Resultado esperado | Resultado obtenido |
+| :--- | :--- |
+| El login procede sin errores, sin intentar migrar productos inexistentes. | El módulo controló la ausencia de datos en el array evitando disparar excepciones en el log. |
+
+**Evidencia de Pruebas:**
+
+<img width="1000" height="413" alt="image" src="https://github.com/user-attachments/assets/43118953-4243-400f-b8d4-d70c84e3f118" />
+<img width="300" height="38" alt="image" src="https://github.com/user-attachments/assets/d4e87b70-856f-4d8b-8fff-369d257463f7" />
