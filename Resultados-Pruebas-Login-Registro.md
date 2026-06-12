@@ -304,6 +304,37 @@
 <img width="1051" height="57" alt="image" src="https://github.com/user-attachments/assets/4d39e03f-a2ab-4114-9ed3-1eb92581c77e" />
 <img width="558" height="232" alt="image" src="https://github.com/user-attachments/assets/808279bb-e9c9-4ffb-b1a7-b1ec455d3642" />
 
+---
+
+#### 📊 Detalle de Ejecución: Caso 20 (Cuenta Activa)
+| ID | Descripción | Tipo | Estado | Defectos |
+| :--- | :--- | :--- | :--- | :--- |
+| **CP-L-020** | Login exitoso con cuenta activa | Manual | **Exitoso** | No se encontraron defectos |
+
+| Resultado esperado | Resultado obtenido |
+| :--- | :--- |
+| Login exitoso, sesión creada correctamente. | Con `status=true` y datos correctos el login completó su ciclo regular sin fricción. |
+
+**Evidencia de Pruebas:**
+<img width="930" height="60" alt="image" src="https://github.com/user-attachments/assets/07f8d626-a657-4c14-9ce7-10805f41358c" />
+<img width="440" height="330" alt="image" src="https://github.com/user-attachments/assets/639f5231-2d5a-442d-8f2e-c3ec3e6d127c" />
+<img width="257" height="504" alt="image" src="https://github.com/user-attachments/assets/117f310b-249d-441b-9c1f-6d6b9dc6f94f" />
+
+---
+
+#### 📊 Detalle de Ejecución: Caso 21 (Incremento de Contador)
+| ID | Descripción | Tipo | Estado | Defectos |
+| :--- | :--- | :--- | :--- | :--- |
+| **CP-L-021** | Contraseña incorrecta incrementa contador | Automatizado | **Exitoso** | No se encontraron defectos |
+
+| Resultado esperado | Resultado obtenido |
+| :--- | :--- |
+| addLoginAttempt() es invocado, total en customer_login incrementa en 1. | El disparador interno en el controlador persistió el entero incremental en la BD. |
+
+**Evidencia de Pruebas:**
+
+<img width="441" height="342" alt="image" src="https://github.com/user-attachments/assets/dd9bd66e-783d-4a60-a137-a6a3d8c3692d" />
+<img width="471" height="21" alt="image" src="https://github.com/user-attachments/assets/4ef8786b-7012-40d7-b853-51f88c4de136" />
 
 
 ---
