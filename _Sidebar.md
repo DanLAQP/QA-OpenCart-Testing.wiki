@@ -13,6 +13,7 @@
 
   * [Plan de Pruebas de Integración](Plan-de-Pruebas-de-Integración#1-plan-de-pruebas-de-integración)
   * [Diseño de Casos de Prueba](Pruebas-de-Integracion#2-diseño-de-casos-de-prueba)
+    * [Login y Registro](Diseno-Pruebas-Login-Registro)
   * [Informe de Resultados](Pruebas-de-Integracion#3-informe-de-resultados)
 </details>
 
