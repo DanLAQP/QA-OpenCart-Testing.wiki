@@ -45,3 +45,20 @@
 
 <img width="441" height="342" alt="Captura de pantalla 2026-06-11 203234" src="https://github.com/user-attachments/assets/6b5c09a8-2d57-4fbc-8b7f-a84915adc076" />
 <img width="266" height="552" alt="image" src="https://github.com/user-attachments/assets/72d9b8a9-341d-43fa-a917-f91e0d7e40e8" />
+
+---
+
+#### 📊 Detalle de Ejecución: Caso 4 (Contraseña Incorrecta)
+| ID | Descripción | Tipo | Estado | Defectos |
+| :--- | :--- | :--- | :--- | :--- |
+| **CP-L-004** | Login con contraseña incorrecta | Manual | **Exitoso** | No se encontraron defectos |
+
+| Resultado esperado | Resultado obtenido |
+| :--- | :--- |
+| Se muestra mensaje error_login genérico sin especificar qué campo falló. | El sistema desplegó la alerta genérica de error protegiendo los datos del usuario. |
+
+**Evidencia de Pruebas:**
+
+<img width="429" height="337" alt="image" src="https://github.com/user-attachments/assets/fb73da9a-988a-4b1b-b83f-5b0d91e162f9" />
+<img width="583" height="129" alt="image" src="https://github.com/user-attachments/assets/84459ecc-45fe-41a3-aa9e-363703941147" />
+
