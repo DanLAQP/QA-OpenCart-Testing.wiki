@@ -126,3 +126,17 @@
 <img width="432" height="336" alt="image" src="https://github.com/user-attachments/assets/cf095809-b2a9-4abc-b2c7-3b46a6f7b674" />
 <img width="556" height="73" alt="image" src="https://github.com/user-attachments/assets/271e67fe-6e3f-47a8-a0fc-a8f1925afdb1" />
 
+---
+
+#### 📊 Detalle de Ejecución: Caso 9 (Generación de Token CSRF)
+| ID | Descripción | Tipo | Estado | Defectos |
+| :--- | :--- | :--- | :--- | :--- |
+| **CP-L-009** | Verificar generación de login_token al cargar página | Automatizado | **Exitoso** | No se encontraron defectos |
+
+| Resultado esperado | Resultado obtenido |
+| :--- | :--- |
+| Se genera login_token de exactamente 26 caracteres en sesión. | Se inyectó con éxito una cadena alfanumérica única en el entorno de la sesión global. |
+
+**Evidencia de Pruebas:**
+
+<img width="441" height="33" alt="image" src="https://github.com/user-attachments/assets/9393ddcd-358b-4112-abf0-e46042490eba" />
