@@ -369,6 +369,62 @@
 
 <img width="472" height="486" alt="image" src="https://github.com/user-attachments/assets/0d1bc8b3-8589-487d-a6dc-e00b8b278ddd" />
 
+---
 
+#### 📊 Detalle de Ejecución: Caso 24 (Integridad de Datos de Sesión)
+| ID | Descripción | Tipo | Estado | Defectos |
+| :--- | :--- | :--- | :--- | :--- |
+| **CP-L-024** | Datos del cliente guardados en sesión | Automatizado | **Exitoso** | No se encontraron defectos |
+
+| Resultado esperado | Resultado obtenido |
+| :--- | :--- |
+| Los datos del cliente en sesión coinciden exactamente con los datos de la BD. | La validación de igualdad determinó consistencia absoluta entre la memoria y persistencia. |
+
+**Evidencia de Pruebas:**
+
+<img width="1192" height="50" alt="image" src="https://github.com/user-attachments/assets/99c46761-2226-4f34-925d-556e01cf848e" />
+
+---
+
+#### 📊 Detalle de Ejecución: Caso 25 (Generación de customer_token)
+| ID | Descripción | Tipo | Estado | Defectos |
+| :--- | :--- | :--- | :--- | :--- |
+| **CP-L-025** | Generación de customer_token tras login | Automatizado | **Exitoso** | No se encontraron defectos |
+
+| Resultado esperado | Resultado obtenido |
+| :--- | :--- |
+| Se genera customer_token de exactamente 26 caracteres en sesión. | Ficha única URL creada satisfactoriamente para la navegación segura del cliente. |
+
+**Evidencia de Pruebas:**
+<img width="1235" height="711" alt="image" src="https://github.com/user-attachments/assets/1ed21255-88f3-4868-8d98-7cb2d1e8106a" />
+
+
+---
+
+#### 📊 Detalle de Ejecución: Caso 26 (Longitud de customer_token)
+| ID | Descripción | Tipo | Estado | Defectos |
+| :--- | :--- | :--- | :--- | :--- |
+| **CP-L-026** | Longitud exacta del customer_token | Automatizado | **Exitoso** | No se encontraron defectos |
+
+| Resultado esperado | Resultado obtenido |
+| :--- | :--- |
+| El token tiene exactamente 26 caracteres. | Evaluación con la función `strlen()` arrojó valor absoluto igual a 26 de forma regular. |
+
+**Evidencia de Pruebas:**
+
+<img width="318" height="52" alt="image" src="https://github.com/user-attachments/assets/2f372ee0-738f-420c-b4ec-2fa133ffe99f" />
+
+---
+
+#### 📊 Detalle de Ejecución: Caso 27 (Registro de IP de Sesión)
+| ID | Descripción | Tipo | Estado | Defectos |
+| :--- | :--- | :--- | :--- | :--- |
+| **CP-L-027** | IP registrada tras login exitoso | Automatizado | **Exitoso** | No se encontraron defectos |
+
+| Resultado esperado | Resultado obtenido |
+| :--- | :--- |
+| addLogin() inserta registro en customer_ip con customer_id e IP correctos. | Registro inmediato guardado en el historial de ubicaciones IP de la cuenta. |
+
+**Evidencia de Pruebas:**
 
 
