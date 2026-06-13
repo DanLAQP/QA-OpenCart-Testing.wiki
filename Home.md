@@ -20,6 +20,7 @@ Bienvenido al proyecto de pruebas unitarias de OpenCart.
 
 
 4. [Implementación de pruebas unitarias](./4-Implementación-de-pruebas-unitarias)
+   - 4.1 [Diseño de pruebas](https://github.com/DanLAQP/QA-OpenCart-Testing/tree/main/docs/plan-pruebas)
 
 5. [Evidencias y Resultados](./5-Evidencias-y-Resultados)
 
