@@ -1,4 +1,4 @@
-## 5.1 Resultados Esperados
+## 6.1 Resultados Esperados
 
 - Reducción de errores
 - Mayor estabilidad
@@ -6,7 +6,7 @@
 
 ---
 
-## 5.2 Evidencias
+## 6.2 Evidencias
 
 ### PHPUnit Ejecutándose
 
@@ -14,7 +14,7 @@
 
 ---
 
-## 5.3 Gestión del Proyecto
+## 6.3 Gestión del Proyecto
 
 El seguimiento de las actividades se realiza mediante GitHub Projects, utilizando una metodología Kanban para organizar las tareas en las siguientes etapas:
 
@@ -28,7 +28,7 @@ El seguimiento de las actividades se realiza mediante GitHub Projects, utilizand
 
 ---
 
-## 5.4 Estado General
+## 6.4 Estado General
 
 | Fase | Estado |
 |---|---|
