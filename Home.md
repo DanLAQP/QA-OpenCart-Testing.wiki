@@ -22,6 +22,8 @@ Bienvenido al proyecto de pruebas unitarias de OpenCart.
    - 4.1 [Diseño de pruebas](https://github.com/DanLAQP/QA-OpenCart-Testing/wiki/4.1-Dise%C3%B1o-de-pruebas)
      - 4.1.1 [Login y Registro](https://github.com/DanLAQP/QA-OpenCart-Testing/wiki/4.1.1-Dise%C3%B1o-Pruebas-Login-Registro)
      - 4.1.2 [Carrito de compras](https://github.com/DanLAQP/QA-OpenCart-Testing/wiki/4.1.2-Dise%C3%B1o-Pruebas-Carrito)
+   - 4.2 [Resultado de pruebas](https://github.com/DanLAQP/QA-OpenCart-Testing/wiki/4.2-Resultado-de-pruebas)
+     - 4.2.1 [Login y Registro](https://github.com/DanLAQP/QA-OpenCart-Testing/wiki/4.2.1-Dise%C3%B1o-Pruebas-Login-Registro)
 5. [Evidencias y Resultados](./5-Evidencias-y-Resultados)
 
 6. [Pruebas de Integración](./Pruebas-de-Integración)
