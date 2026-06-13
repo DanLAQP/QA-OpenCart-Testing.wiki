@@ -11,7 +11,7 @@ Bienvenido al proyecto de pruebas unitarias de OpenCart.
 
 3. [Plan de pruebas unitarias](./3-Plan-de-pruebas-unitarias)
    - 3.1 [Casos de Prueba](https://github.com/DanLAQP/QA-OpenCart-Testing/tree/main/docs/plan-pruebas)
-     - 3.1.1 [Casos para módulo Carrito de compras]((https://github.com/DanLAQP/QA-OpenCart-Testing/blob/main/docs/plan-pruebas/pruebas-carrito-de-compras.md))
+     - 3.1.1 [Casos para módulo Carrito de compras](https://github.com/DanLAQP/QA-OpenCart-Testing/blob/main/docs/plan-pruebas/pruebas-carrito-de-compras.md)
 
 4. [Estrategia y Cobertura](./4-Estrategia-y-Cobertura)
 
