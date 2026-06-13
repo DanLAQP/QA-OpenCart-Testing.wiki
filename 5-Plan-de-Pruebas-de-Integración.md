@@ -6,17 +6,17 @@
 
 ---
 
-## 1. Introducción
+## 5.1. Introducción
 
-### 1.1. Alcance
+### 5.1.1. Alcance
 Este plan proporciona el marco necesario para planificar, gestionar y ejecutar las pruebas de integración del ecosistema OpenCart. El enfoque estará en validar la correcta comunicación e intercambio de datos entre la capa lógica (Controladores), la capa de abstracción de datos (Modelos) y la persistencia en la Base de Datos (MySQL/MariaDB).
 
-### 1.2. Referencias
+### 5.1.2. Referencias
 * Norma ISO/IEC/IEEE 29119.
 * Repositorio Oficial y Documentación de OpenCart.
 * Documentación técnica del framework de pruebas PHPUnit.
 
-### 1.3. Glosario
+### 5.1.3. Glosario
 En este documento se utilizan los siguientes términos abreviados:
 * **MVC-L:** Model-View-Controller-Language (Arquitectura de OpenCart).
 * **DB:** DataBase (Base de Datos).
@@ -25,9 +25,9 @@ En este documento se utilizan los siguientes términos abreviados:
 
 ---
 
-## 2. Contexto de las Pruebas
+## 5.2. Contexto de las Pruebas
 
-### 2.1. Subprocesos de Prueba y Módulos
+### 5.2.1. Subprocesos de Prueba y Módulos
 El sistema consta de los siguientes módulos principales asignados al equipo de 5 integrantes:
 1. **Módulo de Clientes y Autenticación** (Integración de sesiones y registros en BD).
 2. **Módulo de Catálogo y Búsqueda** (Consultas de filtros y stock en BD).
@@ -35,13 +35,13 @@ El sistema consta de los siguientes módulos principales asignados al equipo de 
 4. **Módulo de Ventas e Inventario** (Actualización en cascada de stock y estados).
 5. **Módulo de Localización e Impuestos** (Carga de configuraciones desde la BD).
 
-### 2.2. Elementos de Prueba
+### 5.2.2. Elementos de Prueba
 Se realizarán pruebas a los siguientes elementos:
 * **Backend (PHP):** Interacción directa entre Controladores y Modelos de OpenCart.
 * **Base de Datos (MySQL):** Verificación de inserciones (INSERT), actualizaciones (UPDATE) y eliminaciones (DELETE) tras ejecutar acciones en el código.
 * **Integración:** Comunicación entre los distintos módulos internos (ej. El módulo de Checkout actualizando el módulo de Inventario).
 
-### 2.3. Suposiciones y Restricciones
+### 5.2.3. Suposiciones y Restricciones
 **Suposiciones:**
 * El ambiente de pruebas será una réplica del ambiente de desarrollo.
 * Los datos de prueba representarán escenarios reales (ej. compras con diferentes tipos de moneda e impuestos).
@@ -49,7 +49,7 @@ Se realizarán pruebas a los siguientes elementos:
 **Restricciones:**
 * La configuración del entorno local estará limitada por la complejidad de replicar un servidor web completo, requiriendo el uso de una base de datos de prueba aislada y configuraciones manuales adicionales.
 
-### 2.4. Partes Interesadas
+### 5.2.4. Partes Interesadas
 * **Instructor/Docente:** Aprobación de criterios de aceptación académicos.
 * **Test Lead:** Liderazgo y coordinación del equipo de pruebas, planificación y supervisión.
 * **Test Architect:** Definición de la arquitectura de pruebas, diseño de estrategias.
@@ -58,7 +58,7 @@ Se realizarán pruebas a los siguientes elementos:
 
 ---
 
-## 3. Comunicación de las Pruebas
+## 5.3. Comunicación de las Pruebas
 
 * **Comunicación Interna:** Se usará WhatsApp para conversaciones rápidas, reuniones sincrónicas por Google Meet, y documentos colaborativos (en este caso, la Wiki de GitHub y el tablero Kanban en GitHub Projects).
 * **Comunicación Externa:** Se notificará al docente mediante los servicios de correo institucional o plataforma virtual de aprendizaje.
@@ -66,7 +66,7 @@ Se realizarán pruebas a los siguientes elementos:
 
 ---
 
-## 4. Registro de Riesgos
+## 5.4. Registro de Riesgos
 
 | N° | Riesgos | Probabilidad (1-5) | Impacto (1-5) | Severidad | Plan de Mitigación |
 | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -77,9 +77,9 @@ Se realizarán pruebas a los siguientes elementos:
 
 ---
 
-## 5. Estrategia de Prueba
+## 5.5. Estrategia de Prueba
 
-### 5.1. Entregables de Prueba
+### 5.5.1. Entregables de Prueba
 Los principales entregables de prueba son:
 * Plan de pruebas.
 * Casos de prueba  en la Wiki.
@@ -87,24 +87,24 @@ Los principales entregables de prueba son:
 * Registro de defectos  mediante *Issues* en GitHub.
 * Reportes de estado e Informe final.
 
-### 5.2. Técnicas de diseño de Prueba
+### 5.5.2. Técnicas de diseño de Prueba
 * **Casos de uso:** Se construyen escenarios de prueba según los flujos del usuario  (ej. Flujo completo de agregar al carrito y comprar).
 * **Transición de estados:** Verifican los cambios entre distintos estados del sistema (ej. De pedido "Pendiente" a "Completado" en la BD).
 
-### 5.3. Criterio de Finalización
+### 5.5.3. Criterio de Finalización
 Se consideran finalizadas las pruebas cuando se ejecutan el 100% de los casos de prueba definidos para los requisitos de prioridad alta el Test Lead ha aprobado el informe final de pruebas.
 
-### 5.4. Requisitos del Entorno
+### 5.5.4. Requisitos del Entorno
 * **Framework:** PHPUnit con extensión para Bases de Datos (DbUnit o aserciones de BD).
 * **Infraestructura:** Repositorio en GitHub y GitHub Actions para integración continua.
 * **Base de datos:** Instancia de MySQL de prueba, aislada de la producción.
 
-### 5.5. Re-testing y Regresión
+### 5.5.5. Re-testing y Regresión
 Se deben realizar pruebas de confirmación (re-testing) para validar que los defectos corregidos han sido efectivamente solucionados. Se ejecutará una suite automatizada de regresión tras cada nueva integración o cambio relevante mediante los flujos de GitHub Actions.
 
 ---
 
-## 6. Personal (Roles y Responsabilidades) `Borrador aun no esta definido`
+## 5.6. Personal (Roles y Responsabilidades) `Borrador aun no esta definido`
 
 Para asegurar un proceso bien organizado, se utiliza una matriz RACI para indicar quién es Responsable (R), Aprobador (A), Consultado (C) e Informado (I).
 
@@ -122,6 +122,6 @@ Para asegurar un proceso bien organizado, se utiliza una matriz RACI para indica
 
 ---
 
-## 7. Cronograma
+## 5.7. Cronograma
 
 El cronograma con las actividades detalladas de las pruebas se encuentra documentado y gestionado de manera dinámica mediante el **Tablero Kanban (GitHub Projects)** del equipo, donde se puede visualizar cada fase del proceso de validación, asegurando una ejecución ordenada y controlada de este Sprint de Integración.
