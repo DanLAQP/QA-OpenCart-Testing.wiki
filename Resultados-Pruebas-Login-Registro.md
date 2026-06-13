@@ -1,8 +1,4 @@
-## 📊 REPORTES INDIVIDUALES DE EJECUCIÓN
-
----
-
-### 🔑 COMPONENTE 1: LOGIN Y AUTENTICACIÓN
+### COMPONENTE 1: LOGIN Y AUTENTICACIÓN
 
 #### 📊 Detalle de Ejecución: Caso 1 (Visualizar Login)
 | ID | Descripción | Tipo | Estado | Defectos |
