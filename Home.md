@@ -19,7 +19,7 @@ Bienvenido al proyecto de pruebas unitarias de OpenCart.
      - 3.1.6 [Casos para módulo: Sistema de Reseñas](https://github.com/DanLAQP/QA-OpenCart-Testing/blob/main/docs/plan-pruebas/ppruebas-sistema-de-resenas.md)
 
 4. [Implementación de pruebas unitarias](./4-Implementación-de-pruebas-unitarias)
-   - 4.1 [Diseño de pruebas](https://github.com/DanLAQP/QA-OpenCart-Testing/tree/main/docs/plan-pruebas)
+   - 4.1 [Diseño de pruebas](https://github.com/DanLAQP/QA-OpenCart-Testing/wiki/4.1-Dise%C3%B1o-de-rpuebas)
      - 4.1.1 [Login y Registro](https://github.com/DanLAQP/QA-OpenCart-Testing/wiki/4.1.1-Dise%C3%B1o-Pruebas-Login-Registro)
      - 4.1.2 [Carrito de compras](https://github.com/DanLAQP/QA-OpenCart-Testing/wiki/4.1.2-Dise%C3%B1o-Pruebas-Carrito)
 5. [Evidencias y Resultados](./5-Evidencias-y-Resultados)
