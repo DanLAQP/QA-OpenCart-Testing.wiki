@@ -19,7 +19,7 @@ Bienvenido al proyecto de pruebas unitarias de OpenCart.
      - 3.1.6 [Casos para módulo: Sistema de Reseñas](https://github.com/DanLAQP/QA-OpenCart-Testing/blob/main/docs/plan-pruebas/ppruebas-sistema-de-resenas.md)
 
 
-4. [Estrategia y Cobertura](./4-Estrategia-y-Cobertura)
+4. [Implementación de pruebas unitarias](./4-Implementación-de-pruebas-unitarias)
 
 5. [Evidencias y Resultados](./5-Evidencias-y-Resultados)
 
