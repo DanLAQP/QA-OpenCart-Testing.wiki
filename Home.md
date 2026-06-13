@@ -12,7 +12,7 @@ Bienvenido al proyecto de pruebas unitarias de OpenCart.
 - [3.1 Casos de Prueba](https://github.com/DanLAQP/QA-OpenCart-Testing/tree/main/docs/plan-pruebas)
 ## [4. Estrategia y Cobertura](./4-Estrategia-y-Cobertura)
 ## [5. Evidencias y Resultados](./5-Evidencias-y-Resultados)
-## 6. [Pruebas de Integración](./Pruebas-de-Integración)
+## [6. Pruebas de Integración](./Pruebas-de-Integración)
 
 ---
 
