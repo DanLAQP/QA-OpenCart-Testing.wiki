@@ -1,5 +1,4 @@
-```md
-# 6. Implementación de Pruebas de Integración
+Implementación de Pruebas de Integración
 
 **Sistema Bajo Prueba (SUT):** OpenCart 4.x  
 **Nivel de Prueba:** Pruebas de Integración (Integration Testing)  
