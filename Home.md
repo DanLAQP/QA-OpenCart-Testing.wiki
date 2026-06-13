@@ -11,7 +11,13 @@ Bienvenido al proyecto de pruebas unitarias de OpenCart.
 
 3. [Plan de pruebas unitarias](./3-Plan-de-pruebas-unitarias)
    - 3.1 [Casos de Prueba](https://github.com/DanLAQP/QA-OpenCart-Testing/tree/main/docs/plan-pruebas)
-     - 3.1.1 [Casos para módulo Carrito de compras](https://github.com/DanLAQP/QA-OpenCart-Testing/blob/main/docs/plan-pruebas/pruebas-carrito-de-compras.md)
+     - 3.1.1 [Casos para módulo: Login y Registro](https://github.com/DanLAQP/QA-OpenCart-Testing/blob/main/docs/plan-pruebas/pruebas-login-y-register.md)
+     - 3.1.2 [Casos para módulo: Carrito de Compras](https://github.com/DanLAQP/QA-OpenCart-Testing/blob/main/docs/plan-pruebas/pruebas-carrito-de-compras.md)
+     - 3.1.3 [Casos para módulo: Checkout y pago](https://github.com/DanLAQP/QA-OpenCart-Testing/blob/main/docs/plan-pruebas/pruebas-checkout-y-pago.md)
+     - 3.1.4 [Casos para módulo: Catálogo y Buúqueda](https://github.com/DanLAQP/QA-OpenCart-Testing/blob/main/docs/plan-pruebas/pruebas-catalogo-y-busqueda.md)
+     - 3.1.5 [Casos para módulo: Gestión de Inventario](https://github.com/DanLAQP/QA-OpenCart-Testing/blob/main/docs/plan-pruebas/pruebas-gestion-inventario.md)
+     - 3.1.6 [Casos para módulo: Sistema de Reseñas](https://github.com/DanLAQP/QA-OpenCart-Testing/blob/main/docs/plan-pruebas/ppruebas-sistema-de-resenas.md)
+
 
 4. [Estrategia y Cobertura](./4-Estrategia-y-Cobertura)
 
