@@ -38,7 +38,7 @@ Bienvenido al proyecto de pruebas unitarias de OpenCart.
 
 
 
-5. [Pruebas de Integración](./5-Pruebas-de-Integración)
+5. [Plan de Pruebas de Integración](./5-Plan-de-Pruebas-de-Integración)
 
 6. [Evidencias y Resultados](./6-Evidencias-y-Resultados)
 
