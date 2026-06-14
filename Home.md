@@ -16,7 +16,8 @@ Bienvenido al proyecto de pruebas unitarias de OpenCart.
      - 3.1.3 [Casos para módulo: Checkout y pago](https://github.com/DanLAQP/QA-OpenCart-Testing/blob/main/docs/plan-pruebas/pruebas-checkout-y-pago.md)
      - 3.1.4 [Casos para módulo: Catálogo y Buúqueda](https://github.com/DanLAQP/QA-OpenCart-Testing/blob/main/docs/plan-pruebas/pruebas-catalogo-y-busqueda.md)
      - 3.1.5 [Casos para módulo: Gestión de Inventario](https://github.com/DanLAQP/QA-OpenCart-Testing/blob/main/docs/plan-pruebas/pruebas-gestion-inventario.md)
-     - 3.1.6 [Casos para módulo: Sistema de Reseñas](https://github.com/DanLAQP/QA-OpenCart-Testing/blob/main/docs/plan-pruebas/ppruebas-sistema-de-resenas.md)
+     - 3.1.6 [Casos para módulo: Sistema de Reseñas](https://github.com/DanLAQP/QA-OpenCart-Testing/blob/main/docs/plan-pruebas/pruebas-sistema-de-resenas.md)
+
 
 4. [Implementación de pruebas funcionales](./4-Implementación-de-pruebas-funcionales)
    - 4.1 [Diseño de pruebas](https://github.com/DanLAQP/QA-OpenCart-Testing/wiki/4.1-Dise%C3%B1o-de-pruebas)
