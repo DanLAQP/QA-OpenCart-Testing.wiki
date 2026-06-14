@@ -6,8 +6,9 @@ Bienvenido al proyecto de pruebas unitarias de OpenCart.
 
 ## Documentación
 
-- [1. Plan de Pruebas](./1-Plan-de-Pruebas)
-2. [Módulos y Asignaciones](./2-Modulos-y-Asignaciones)
+1. [Módulos y Asignaciones](./1-Modulos-y-Asignaciones)
+
+2. [Plan de pruebas unitarias](https://github.com/DanLAQP/QA-OpenCart-Testing/tree/main/tests/unitarias)
 
 3. [Plan de pruebas funcionales](./3-Plan-de-pruebas-funcionales)
    - 3.1 [Casos de Prueba](https://github.com/DanLAQP/QA-OpenCart-Testing/tree/main/docs/plan-pruebas)
