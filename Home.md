@@ -36,9 +36,11 @@ Bienvenido al proyecto de pruebas unitarias de OpenCart.
      - 4.2.5 [Gestión de Inventario](https://github.com/DanLAQP/QA-OpenCart-Testing/wiki/4.2.5-Resultado-de-pruebas-Gestion-Inventario)
      - 4.2.6 [Sistema de Reseñas](https://github.com/DanLAQP/QA-OpenCart-Testing/wiki/4.2.6-Resultado-de-pruebas-Sistema-Resenas)
 
-5. [Evidencias y Resultados](./5-Evidencias-y-Resultados)
 
-6. [Pruebas de Integración](./Pruebas-de-Integración)
+
+5. [Pruebas de Integración](./5-Pruebas-de-Integración)
+
+6. [Evidencias y Resultados](./6-Evidencias-y-Resultados)
 
 ---
 
