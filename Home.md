@@ -21,9 +21,19 @@ Bienvenido al proyecto de pruebas unitarias de OpenCart.
 4. [Implementación de pruebas funcionales](./4-Implementación-de-pruebas-funcionales)
    - 4.1 [Diseño de pruebas](https://github.com/DanLAQP/QA-OpenCart-Testing/wiki/4.1-Dise%C3%B1o-de-pruebas)
      - 4.1.1 [Login y Registro](https://github.com/DanLAQP/QA-OpenCart-Testing/wiki/4.1.1-Dise%C3%B1o-Pruebas-Login-Registro)
-     - 4.1.2 [Carrito de compras](https://github.com/DanLAQP/QA-OpenCart-Testing/wiki/4.1.2-Dise%C3%B1o-Pruebas-Carrito)
+     - 4.1.2 [Carrito de Compras](https://github.com/DanLAQP/QA-OpenCart-Testing/wiki/4.1.2-Dise%C3%B1o-Pruebas-Carrito)
+     - 4.1.3 [Checkout y Pago](https://github.com/DanLAQP/QA-OpenCart-Testing/wiki/4.1.3-Dise%C3%B1o-Pruebas-Checkout-Pago)
+     - 4.1.4 [Catálogo y Búsqueda](https://github.com/DanLAQP/QA-OpenCart-Testing/wiki/4.1.4-Dise%C3%B1o-Pruebas-Catalogo-Busqueda)
+     - 4.1.5 [Gestión de Inventario](https://github.com/DanLAQP/QA-OpenCart-Testing/wiki/4.1.5-Dise%C3%B1o-Pruebas-Gestion-Inventario)
+     - 4.1.6 [Sistema de Reseñas](https://github.com/DanLAQP/QA-OpenCart-Testing/wiki/4.1.6-Dise%C3%B1o-Pruebas-Sistema-Resenas)
+
    - 4.2 [Resultado de pruebas](https://github.com/DanLAQP/QA-OpenCart-Testing/wiki/4.2-Resultado-de-pruebas)
-     - 4.2.1 [Login Registro](https://github.com/DanLAQP/QA-OpenCart-Testing/wiki/Resultado-de-pruebas-Login-Registro)
+     - 4.2.1 [Login y Registro](https://github.com/DanLAQP/QA-OpenCart-Testing/wiki/4.2.1-Resultado-de-pruebas-Login-Registro)
+     - 4.2.2 [Carrito de Compras](https://github.com/DanLAQP/QA-OpenCart-Testing/wiki/4.2.2-Resultado-de-pruebas-Carrito)
+     - 4.2.3 [Checkout y Pago](https://github.com/DanLAQP/QA-OpenCart-Testing/wiki/4.2.3-Resultado-de-pruebas-Checkout-Pago)
+     - 4.2.4 [Catálogo y Búsqueda](https://github.com/DanLAQP/QA-OpenCart-Testing/wiki/4.2.4-Resultado-de-pruebas-Catalogo-Busqueda)
+     - 4.2.5 [Gestión de Inventario](https://github.com/DanLAQP/QA-OpenCart-Testing/wiki/4.2.5-Resultado-de-pruebas-Gestion-Inventario)
+     - 4.2.6 [Sistema de Reseñas](https://github.com/DanLAQP/QA-OpenCart-Testing/wiki/4.2.6-Resultado-de-pruebas-Sistema-Resenas)
 
 5. [Evidencias y Resultados](./5-Evidencias-y-Resultados)
 
