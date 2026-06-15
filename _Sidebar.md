@@ -7,6 +7,7 @@
   * [Diseño de Casos de Prueba](Casos-de-Prueba-Unitarias#2-diseño-de-casos-de-prueba)
     * [Login y Registro](Diseno-Pruebas-Login-Registro)
     * [Carrito de Compra](Diseno-Pruebas-Carrito)
+    * [Checkout y Pago] (4.1.3-Diseño-Pruebas-Checkout-Pago)
   * [Informe de Resultados](Pruebas-Unitarias#3-informe-de-resultados)
     * [Login y Registro](Resultados-Pruebas-Login-Registro)
 
