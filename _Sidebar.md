@@ -6,7 +6,7 @@
   * [Plan de Pruebas Unitarias](Plan-de-Pruebas-Unitarias#1-Plan-de-Pruebas-Unitarias)
   * [Diseño de Casos de Prueba](Casos-de-Prueba-Unitarias#2-diseño-de-casos-de-prueba)
     * [Login y Registro](Diseno-Pruebas-Login-Registro)
-    * [Carrito de Compra](Diseno-Pruebas-Carrito)
+    * [Carrito de Compra](4.1.2-Diseño-Pruebas-Carrito)
     * [Checkout y Pago](4.1.3‐Diseño-Pruebas-Checkout-Pago)
   * [Informe de Resultados](Pruebas-Unitarias#3-informe-de-resultados)
     * [Login y Registro](Resultados-Pruebas-Login-Registro)
