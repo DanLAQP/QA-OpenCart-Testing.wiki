@@ -12,14 +12,20 @@
     * [Gestión de Inventario](4.1.5-Diseño-Pruebas-Gestion-Inventario)
     * [Sistema de Reseñas](4.1.6-Diseño-Pruebas-Sistema-Resenas)
   * [Informe de Resultados](Pruebas-Unitarias#3-informe-de-resultados)
-    * [Login y Registro](Resultados-Pruebas-Login-Registro)
+    * [Login y Registro](4.2.1-Resultado-de-pruebas-Login-Registro)
+    * [Carrito de Compra](4.2.2-Resultado-de-pruebas-Carrito)
+    * [Checkout y Pago]()
+    * [Catálogo y Busqueda]()
+    * [Gestión de Inventario]()
+    * [Sistema de Reseñas](4.2.6-Resultado-de-pruebas-Sistema-Resenas)
+  * [Informe de Resultados](Pruebas-Unitarias#3-informe-de-resultados)
 
 </details>
 
 <details open>
   <summary><strong><a href="Pruebas-de-Integracion">Pruebas de Integración</a></strong></summary>
 
-  * [Plan de Pruebas de Integración](Plan-de-Pruebas-de-Integración#1-plan-de-pruebas-de-integración)
+  * [Plan de Pruebas de Integración](5-Plan-de-Pruebas-de-Integración)
   * [Diseño de Casos de Prueba](Pruebas-de-Integracion#2-diseño-de-casos-de-prueba)
   * [Informe de Resultados](Pruebas-de-Integracion#3-informe-de-resultados)
 </details>
