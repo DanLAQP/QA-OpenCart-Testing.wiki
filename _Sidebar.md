@@ -14,9 +14,9 @@
   * Informe de Resultados
     * [Login y Registro](4.2.1-Resultado-de-pruebas-Login-Registro)
     * [Carrito de Compra](4.2.2-Resultado-de-pruebas-Carrito)
-    * [Checkout y Pago]()
-    * [Catálogo y Busqueda]()
-    * [Gestión de Inventario]()
+    * [Checkout y Pago](4.2.3‐Diseño-Pruebas-Checkout-Pago)
+    * [Catálogo y Busqueda](4.2.4-Diseño-Pruebas-Catalogo-Busqueda)
+    * [Gestión de Inventario](4.2.5-Diseño-Pruebas-Gestion-Inventario)
     * [Sistema de Reseñas](4.2.6-Resultado-de-pruebas-Sistema-Resenas)
   * Informe de Resultados
 
