@@ -26,13 +26,13 @@
   <summary><strong><a href="Pruebas-de-Integracion">Pruebas de Integración</a></strong></summary>
 
   * [Plan de Pruebas de Integración](5-Plan-de-Pruebas-de-Integración)
-  * [Diseño de Casos de Prueba](Pruebas-de-Integracion#2-diseño-de-casos-de-prueba)
+  * Diseño de Casos de Prueba
     * [Gestión de Usuarios](5.2.1‐Diseño-Pruebas-Gestion-Usuario)
     * [Catálogo y Reseñas](5.2.2‐Diseño-Pruebas-Catálogo-Resenas)
     * [Flujo de Compra y Carrito](5.2.3‐Diseño-Pruebas-Flujo-de-Compra-y-Carrito)
     * [Procesamiento de Pago y Envíos](5.2.4‐Diseño-Pruebas-Procesamiento-de-Pago-y-Envíos)
     * [Gestión de Inventario](5.2.5‐Diseño-Pruebas-Gestión-de-Inventario)
-  * [Informe de Resultados](Pruebas-de-Integracion#3-informe-de-resultados)
+  * Informe de Resultados
     * [Gestión de Usuarios](5.3.1‐Diseño-Pruebas-Gestion-Usuario)
     * [Catálogo y Reseñas](5.3.2‐Diseño-Pruebas-Catálogo-Resenas)
     * [Flujo de Compra y Carrito](5.3.3‐Diseño-Pruebas-Flujo-de-Compra-y-Carrito)
