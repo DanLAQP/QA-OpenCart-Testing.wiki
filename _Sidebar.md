@@ -7,15 +7,15 @@
   * Diseño de Casos de Prueba
     * [Login y Registro](4.1.1-Diseño-Pruebas-Login-Registro)
     * [Carrito de Compra](4.1.2-Diseño-Pruebas-Carrito)
-    * [Checkout y Pago](4.1.3‐Diseño-Pruebas-Checkout-Pago)
+    * [Checkout y Pago](4.1.3-Diseño-Pruebas-Checkout-Pago)
     * [Catálogo y Busqueda](4.1.4-Diseño-Pruebas-Catalogo-Busqueda)
     * [Gestión de Inventario](4.1.5-Diseño-Pruebas-Gestion-Inventario)
     * [Sistema de Reseñas](4.1.6-Diseño-Pruebas-Sistema-Resenas)
   * Informe de Resultados
     * [Login y Registro](4.2.1-Resultado-de-pruebas-Login-Registro)
     * [Carrito de Compra](4.2.2-Resultado-de-pruebas-Carrito)
-    * [Checkout y Pago](4.2.3‐Diseño-Pruebas-Checkout-Pago)
-    * [Catálogo y Busqueda](4.2.4-Diseño-Pruebas-Catalogo-Busqueda)
+    * [Checkout y Pago](4.2.3-Resultado-de-pruebas-Checkout-Pago)
+    * [Catálogo y Busqueda](4.2.4-Resultado-de-pruebas-Catalogo-Busqueda)
     * [Gestión de Inventario](4.2.5-Resultado-de-pruebas-Gestion-Inventario)
     * [Sistema de Reseñas](4.2.6-Resultado-de-pruebas-Sistema-Resenas)
   * Informe de Resultados
