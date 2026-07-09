@@ -45,7 +45,7 @@ Bienvenido al proyecto de pruebas unitarias de OpenCart.
 
 7. [Plan de Pruebas de Sistema](https://github.com/DanLAQP/QA-OpenCart-Testing/blob/main/tests/sistema/README.md)
 
-8. [Evidencias y Resultados de Pruebas de sistema]()
+8. [Evidencias y Resultados de Pruebas de sistema](./8-Evidencias-y-Resultados-de-Pruebas-de-Sistema)
 
 ---
 
