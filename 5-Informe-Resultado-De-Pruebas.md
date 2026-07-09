@@ -6,7 +6,7 @@ Este documento presenta el reporte oficial de la ejecución de la suite de prueb
 
 La ejecución de las pruebas se ha completado de manera satisfactoria, validando la correcta interacción entre los componentes del sistema y la base de datos real. No se detectaron fallos ni errores en ninguno de los flujos evaluados.
 
-* **Estado Global:** ✅ **ÉXITO (100% Passed)**
+* **Estado Global:** **ÉXITO (100% Passed)**
 * **Total de Pruebas (Tests):** 55
 * **Total de Aserciones (Assertions):** 111
 * **Herramienta:** PHPUnit 10.5.64
