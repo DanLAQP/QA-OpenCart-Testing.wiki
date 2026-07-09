@@ -47,6 +47,8 @@ Bienvenido al proyecto de pruebas unitarias de OpenCart.
 
 8. [Evidencias y Resultados de Pruebas de sistema](./8-Evidencias-y-Resultados-de-Pruebas-de-Sistema)
 
+9. [Pruebas de Aceptación](./Pruebas-de-Aceptacion)
+
 ---
 
 ## Objetivo General
