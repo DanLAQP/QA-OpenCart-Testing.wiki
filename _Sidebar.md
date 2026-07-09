@@ -18,7 +18,6 @@
     * [Catálogo y Busqueda](4.2.4-Resultado-de-pruebas-Catalogo-Busqueda)
     * [Gestión de Inventario](4.2.5-Resultado-de-pruebas-Gestion-Inventario)
     * [Sistema de Reseñas](4.2.6-Resultado-de-pruebas-Sistema-Resenas)
-  * Informe de Resultados
 
 </details>
 
@@ -36,12 +35,7 @@
     * [Gestión Catalago y Busqueda](5.2.7‐Diseño-Pruebas-Catalogo-y-Busqueda)
     * [Gestión Clientes autenticacion](5.2.8‐Diseño-Pruebas-Clientes-autenticacion)
     * [Gestión Envios](5.2.9‐Diseño-Pruebas-Envios)
-  * Informe de Resultados
-    * [Gestión de Usuarios](5.3.1‐Diseño-Pruebas-Gestion-Usuario)
-    * [Catálogo y Reseñas](5.3.2‐Diseño-Pruebas-Catálogo-Resenas)
-    * [Flujo de Compra y Carrito](5.3.3‐Diseño-Pruebas-Flujo-de-Compra-y-Carrito)
-    * [Procesamiento de Pago y Envíos](5.3.4‐Diseño-Pruebas-Procesamiento-de-Pago-y-Envíos)
-    * [Gestión de Inventario](5.3.5‐Diseño-Pruebas-Gestión-de-Inventario)
+  * [Informe de Resultados](5-Informe-Resultado-De-Pruebas)
 </details>
 
 <details open>
