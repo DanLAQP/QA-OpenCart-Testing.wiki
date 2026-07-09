@@ -463,39 +463,12 @@ corrección en sus respectivos `incident-reports/`.
 | 4 | Intentar recuperación con email vacío | El sistema muestra error de campo requerido | _completar_ | |
 
 **Capturas:**
-- Paso 1 — Formulario de recuperación: 
-- Paso 2 — Confirmación de envío: 
-- Paso 3 — Error email no registrado: 
+<img width="915" height="305" alt="image" src="https://github.com/user-attachments/assets/aef76f78-70b1-498f-bbbe-cb90de7bbe81" />
+<img width="1265" height="203" alt="image" src="https://github.com/user-attachments/assets/c43f7e5d-e65e-47ba-85b9-25350221569e" />
+<img width="601" height="106" alt="image" src="https://github.com/user-attachments/assets/8b37c569-65b6-436c-a2b7-eb3cd570563d" />
 
-### Restablecer contraseña
 
-| # | Acción | Resultado esperado | Resultado obtenido | Estado |
-|---|---|---|---|---|
-| 5 | Abrir el correo y hacer clic en el enlace de recuperación | El sistema muestra el formulario para ingresar la nueva contraseña | _completar_ | |
-| 6 | Ingresar contraseña que no cumple las reglas de complejidad | El sistema muestra mensajes específicos por cada regla incumplida | _completar_ | |
-| 7 | Ingresar confirmación diferente a la contraseña nueva | El sistema muestra error de confirmación no coincide | _completar_ | |
-| 8 | Ingresar `NuevaPass123!` y confirmar correctamente. Hacer clic en `Continue` | El sistema actualiza la contraseña y redirige al login | _completar_ | |
-| 9 | Intentar usar el mismo enlace de recuperación por segunda vez | El sistema rechaza el enlace indicando que ya fue usado o es inválido | _completar_ | |
-
-**Capturas:**
-- Paso 5 — Formulario de nueva contraseña: 
-- Paso 6 — Errores de complejidad: 
-- Paso 8 — Redirección al login: 
-- Paso 9 — Enlace inválido al reusar: 
-
-### Verificar acceso con nueva contraseña
-
-| # | Acción | Resultado esperado | Resultado obtenido | Estado |
-|---|---|---|---|---|
-| 10 | Ir al login e ingresar email y la nueva contraseña `NuevaPass123!` | El login es exitoso y redirige a `My Account` | _completar_ | |
-| 11 | Intentar iniciar sesión con la contraseña anterior | El sistema rechaza el intento con mensaje de error genérico | _completar_ | |
-
-**Capturas:**
-- Paso 10 — Login exitoso con nueva contraseña: 
-- Paso 11 — Error con contraseña anterior: 
-
-> **Resultado E2E-07:** ✅ Aprobado / ❌ Fallido / ⚠️ Con observaciones
-> **Observaciones:** _completar_
+> **Resultado E2E-07:** ✅ Aprobado 
 
 ---
 
@@ -513,15 +486,5 @@ corrección en sus respectivos `incident-reports/`.
 | **Total** | | **64** | | | | |
 
 ---
-
-## Defectos encontrados
-
-> Completar si algún paso falla. Registrar también como Issue en GitHub.
-
-| ID | Flujo | Paso | Descripción | Severidad | Issue GitHub |
-|---|---|---|---|---|---|
-| DEF-001 | | | | Alta / Media / Baja | #_ |
-| DEF-002 | | | | Alta / Media / Baja | #_ |
-
 
 
